@@ -1,13 +1,13 @@
 {
-  "retrieved_at": "2026-12-06T22:52:27.648500+00:00",
+  "retrieved_at": "2026-12-06T23:49:45.912394+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Sun, 06 Dec 2026 22:52:27 GMT",
-        "Age": "878",
+        "Date": "Sun, 06 Dec 2026 23:49:45 GMT",
+        "Age": "106",
         "Last-Modified": null
       },
       "evidence": [
@@ -15,10 +15,12 @@
         "ings - 42 Bearish Sentiment How do you feel about ANT? Bullish Bearish Link your Stocktwits account Ask your agent for live sentiment, watcher",
         "2 Bearish Sentiment How do you feel about ANT? Bullish Bearish Link your Stocktwits account Ask your agent for live sentiment, watchers, trend",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
+        "Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks Nasdaq News: Markets Promising Large C",
+        "Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks Nasdaq News: Markets Promising Large Cap Stocks To Watch Tod",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Use App AI Agent Trending ",
         "Symbol ANT Exchange: NASDAQ · Updated 07:59 PM EST ANT Anthropic $125.04 $4.96 (4.10%) Today · Closed $126.00 $0.9586 (0.76%) After Hours 5 0 , ",
-        "$126.00 $0.9586 (0.76%) After Hours 5 0 , 3 8 2 News · Anthropic, OpenAI Just Found Weaknesses In The Mathematics That Keeps The Internet Secure",
-        "ecure 5 0 , 3 8 2 Mkt Cap $1.68T Vol 189.54M About ANT Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
+        "$126.00 $0.9586 (0.76%) After Hours 5 0 , 3 9 3 News · Anthropic, OpenAI Just Found Weaknesses In The Mathematics That Keeps The Internet Secure",
+        "ecure 5 0 , 3 9 3 Mkt Cap $1.68T Vol 189.54M About ANT Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
         "collaboration with academia, industry, and government. Anthropic offers AI models under the Claude brand, tailored for use cases such as complex",
         "hold it for the next 10 years, which are you choosing: Anthropic ($ANT) or SpaceX ($SPCX)? 80 101 9.5K votes Related Symbols Loading... Advertis",
         " 10 years, which are you choosing: Anthropic ($ANT) or SpaceX ($SPCX)? 80 101 9.5K votes Related Symbols Loading... Advertisement | Remove ad"
@@ -31,8 +33,8 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Sun, 06 Dec 2026 22:52:27 GMT",
-        "Age": null,
+        "Date": "Sun, 06 Dec 2026 23:49:46 GMT",
+        "Age": "721",
         "Last-Modified": null
       },
       "evidence": [
@@ -52,16 +54,16 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Sun, 06 Dec 2026 22:52:28 GMT",
-        "Age": "641",
+        "Date": "Sun, 06 Dec 2026 23:49:46 GMT",
+        "Age": "332",
         "Last-Modified": null
       },
       "evidence": [
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trending News Earnings All DIA 0.98% SPY 2.15% QQQ 3.65% Trend",
-        ") -$0.3776 P/B 10.14 Rev/Employee - Earnings Feb 09 35 Bearish Sentiment How do you feel about SPCX? Bullish Bearish upordown26 21h ago $SPCX ",
-        "eb 09 35 Bearish Sentiment How do you feel about SPCX? Bullish Bearish upordown26 21h ago $SPCX while retail is worried about the $10 drop, th",
-        " Bearish Sentiment How do you feel about SPCX? Bullish Bearish upordown26 21h ago $SPCX while retail is worried about the $10 drop, the big bo",
-        " 20-day at $136.66, then the 50-day at $144.78.\n\nBias: Bearish. Needs to reclaim $136.66 just to stabilize. 3 PARABOLJOKER 5h ago $SPCX the co",
+        ") -$0.3776 P/B 10.14 Rev/Employee - Earnings Feb 09 35 Bearish Sentiment How do you feel about SPCX? Bullish Bearish upordown26 22h ago $SPCX ",
+        "eb 09 35 Bearish Sentiment How do you feel about SPCX? Bullish Bearish upordown26 22h ago $SPCX while retail is worried about the $10 drop, th",
+        " Bearish Sentiment How do you feel about SPCX? Bullish Bearish upordown26 22h ago $SPCX while retail is worried about the $10 drop, the big bo",
+        " 20-day at $136.66, then the 50-day at $144.78.\n\nBias: Bearish. Needs to reclaim $136.66 just to stabilize. 3 PARABOLJOKER 6h ago $SPCX the co",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trendi",
         "mbol SPCX Exchange: NASDAQ · Updated 07:59 PM EST SPCX SpaceX $130.72 $6.73 (4.85%) Today · Closed $132.01 $1.29 (0.98%) After Hours 1 1 6 , ",
@@ -90,15 +92,17 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Sun, 06 Dec 2026 22:52:28 GMT",
-        "Age": "91",
+        "Date": "Sun, 06 Dec 2026 23:49:46 GMT",
+        "Age": "346",
         "Last-Modified": null
       },
       "evidence": [
-        "/B 14.64 Rev/Employee $5,141,380.95 Earnings Nov 17 55 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Mikow 59m ago $NVDA “abso",
-        "ov 17 55 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Mikow 59m ago $NVDA “absolutely no evidence of crime” that’s a pretty s",
-        " Bullish Sentiment How do you feel about NVDA? Bullish Bearish Mikow 59m ago $NVDA “absolutely no evidence of crime” that’s a pretty strong as",
+        "/B 14.64 Rev/Employee $5,141,380.95 Earnings Nov 17 55 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Mikow 1h ago $NVDA “absol",
+        "ov 17 55 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Mikow 1h ago $NVDA “absolutely no evidence of crime” that’s a pretty st",
+        " Bullish Sentiment How do you feel about NVDA? Bullish Bearish Mikow 1h ago $NVDA “absolutely no evidence of crime” that’s a pretty strong ass",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
+        "Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks Nasdaq News: Markets 3 topics likely t",
+        "Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks Nasdaq News: Markets 3 topics likely to come up during Howar",
         ", physical AI exploding, sovereign deals stacking, and SpaceX orbital data centers coming. Demand is nowhere near satisfied and supply is the",
         "hold it for the next 10 years, which are you choosing: Anthropic ($ANT) or SpaceX ($SPCX)? 80 101 9.5K votes Related Symbols Loading... Advertis",
         " 10 years, which are you choosing: Anthropic ($ANT) or SpaceX ($SPCX)? 80 101 9.5K votes Related Symbols Loading... Advertisement | Remove ad"
@@ -111,22 +115,22 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Sun, 06 Dec 2026 22:52:29 GMT",
+        "Date": "Sun, 06 Dec 2026 23:49:47 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3342.00热度 -7.81% 加自选 2 摩尔线程-U SH68",
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3342.00热度 -7.81% 加自选 2 摩尔线程-U SH688795 595.00热度 -8.66% 加自选 3 华胜天成 SH600410",
-        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3342.00热度 -7.81% 加自选 2 摩尔线程-U SH688795 595.00热度 -8.66% 加自选 3 华胜天成 SH600410 529.00热度 +10.0",
-        " 英伟达 NVDA 3342.00热度 -7.81% 加自选 2 摩尔线程-U SH688795 595.00热度 -8.66% 加自选 3 华胜天成 SH600410 529.00热度 +10.00% 加自选 4 四川长虹 SH600839 460.00热度 +9.97%",
-        "程-U SH688795 595.00热度 -8.66% 加自选 3 华胜天成 SH600410 529.00热度 +10.00% 加自选 4 四川长虹 SH600839 460.00热度 +9.97% 加自选 5 中国长城 SZ000066 449.00热度 +10.02",
-        "天成 SH600410 529.00热度 +10.00% 加自选 4 四川长虹 SH600839 460.00热度 +9.97% 加自选 5 中国长城 SZ000066 449.00热度 +10.02% 加自选 6 中际旭创 SZ300308 394.00热度 -9.12%",
-        "川长虹 SH600839 460.00热度 +9.97% 加自选 5 中国长城 SZ000066 449.00热度 +10.02% 加自选 6 中际旭创 SZ300308 394.00热度 -9.12% 加自选 7 Anthropic ANT 347.00热度 +4.10%",
-        "长城 SZ000066 449.00热度 +10.02% 加自选 6 中际旭创 SZ300308 394.00热度 -9.12% 加自选 7 Anthropic ANT 347.00热度 +4.10% 加自选 8 中国平安 SH601318 332.00热度 -0.70% ",
-        "00热度 +10.02% 加自选 6 中际旭创 SZ300308 394.00热度 -9.12% 加自选 7 Anthropic ANT 347.00热度 +4.10% 加自选 8 中国平安 SH601318 332.00热度 -0.70% 加自选 打开雪球APP",
-        "际旭创 SZ300308 394.00热度 -9.12% 加自选 7 Anthropic ANT 347.00热度 +4.10% 加自选 8 中国平安 SH601318 332.00热度 -0.70% 加自选 打开雪球APP",
-        "nthropic ANT 347.00热度 +4.10% 加自选 8 中国平安 SH601318 332.00热度 -0.70% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6817.00热度 -7.81% 加自选 2 摩尔线程-U SH68",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6817.00热度 -7.81% 加自选 2 摩尔线程-U SH688795 1567.00热度 -8.66% 加自选 3 中国长城 SZ00006",
+        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6817.00热度 -7.81% 加自选 2 摩尔线程-U SH688795 1567.00热度 -8.66% 加自选 3 中国长城 SZ000066 1131.00热度 +10",
+        "英伟达 NVDA 6817.00热度 -7.81% 加自选 2 摩尔线程-U SH688795 1567.00热度 -8.66% 加自选 3 中国长城 SZ000066 1131.00热度 +10.02% 加自选 4 华胜天成 SH600410 1083.00热度 +10.",
+        "U SH688795 1567.00热度 -8.66% 加自选 3 中国长城 SZ000066 1131.00热度 +10.02% 加自选 4 华胜天成 SH600410 1083.00热度 +10.00% 加自选 5 四川长虹 SH600839 1005.00热度 +9.",
+        " SZ000066 1131.00热度 +10.02% 加自选 4 华胜天成 SH600410 1083.00热度 +10.00% 加自选 5 四川长虹 SH600839 1005.00热度 +9.97% 加自选 6 Anthropic ANT 821.00热度 +4.10",
+        " SH600410 1083.00热度 +10.00% 加自选 5 四川长虹 SH600839 1005.00热度 +9.97% 加自选 6 Anthropic ANT 821.00热度 +4.10% 加自选 7 中际旭创 SZ300308 769.00热度 -9.12% ",
+        "0热度 +10.00% 加自选 5 四川长虹 SH600839 1005.00热度 +9.97% 加自选 6 Anthropic ANT 821.00热度 +4.10% 加自选 7 中际旭创 SZ300308 769.00热度 -9.12% 加自选 8 红太阳 SZ000525 740.",
+        "长虹 SH600839 1005.00热度 +9.97% 加自选 6 Anthropic ANT 821.00热度 +4.10% 加自选 7 中际旭创 SZ300308 769.00热度 -9.12% 加自选 8 红太阳 SZ000525 740.00热度 -8.07% 加",
+        "nthropic ANT 821.00热度 +4.10% 加自选 7 中际旭创 SZ300308 769.00热度 -9.12% 加自选 8 红太阳 SZ000525 740.00热度 -8.07% 加自选 打开雪球APP",
+        "中际旭创 SZ300308 769.00热度 -9.12% 加自选 8 红太阳 SZ000525 740.00热度 -8.07% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
