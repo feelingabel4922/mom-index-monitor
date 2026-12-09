@@ -1,13 +1,13 @@
 {
-  "retrieved_at": "2026-12-09T19:06:09.429718+00:00",
+  "retrieved_at": "2026-12-09T20:25:19.805633+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Wed, 09 Dec 2026 19:06:09 GMT",
-        "Age": "223",
+        "Date": "Wed, 09 Dec 2026 20:25:19 GMT",
+        "Age": "272",
         "Last-Modified": null
       },
       "evidence": [
@@ -16,12 +16,11 @@
         "8 Bearish Sentiment How do you feel about ANT? Bullish Bearish Link your Stocktwits account Ask your agent for live sentiment, watchers, trend",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Use App AI Agent Trending ",
-        "Symbol ANT Exchange: NASDAQ · Updated 02:02 PM EST ANT Anthropic $119.45 $2.65 (2.27%) Today 5 0 , 9 5 5 News · Anthropic CEO Welcomes New State",
-        "thropic $119.45 $2.65 (2.27%) Today 5 0 , 9 5 5 News · Anthropic CEO Welcomes New State AI Safety Bills, Sees Promising Safeguards But Reserves ",
-        "sition 5 0 , 9 5 5 Mkt Cap $1.56T Vol 46.47M About ANT Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
+        "Symbol ANT Exchange: NASDAQ · Updated 03:19 PM EST ANT Anthropic $118.81 $2.01 (1.72%) Today 5 0 , 9 5 5 News · Anthropic CEO Welcomes New State",
+        "thropic $118.81 $2.01 (1.72%) Today 5 0 , 9 5 5 News · Anthropic CEO Welcomes New State AI Safety Bills, Sees Promising Safeguards But Reserves ",
+        "sition 5 0 , 9 5 5 Mkt Cap $1.56T Vol 58.12M About ANT Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
         "collaboration with academia, industry, and government. Anthropic offers AI models under the Claude brand, tailored for use cases such as complex",
-        "o its EVs The Verge Mathematicians are not happy about Anthropic's 'draconian' cryptography ban Insider Loading... Top Discussions StocktwitsPol",
-        "? 95 148 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "? 95 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -31,15 +30,15 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Wed, 09 Dec 2026 19:06:09 GMT",
-        "Age": "157",
+        "Date": "Wed, 09 Dec 2026 20:25:20 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "10.74M 49 Neutral Sentiment How do you feel about GLD? Bullish Bearish StocktwitsNews 1h ago Gold Gains Ahead Of Fed Rate Decision — Strategis",
-        "9 Neutral Sentiment How do you feel about GLD? Bullish Bearish StocktwitsNews 1h ago Gold Gains Ahead Of Fed Rate Decision — Strategist Says I",
+        "10.74M 54 Neutral Sentiment How do you feel about GLD? Bullish Bearish StocktwitsNews 2h ago Gold Gains Ahead Of Fed Rate Decision — Strategis",
+        "4 Neutral Sentiment How do you feel about GLD? Bullish Bearish StocktwitsNews 2h ago Gold Gains Ahead Of Fed Rate Decision — Strategist Says I",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
-        "? 95 148 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "? 95 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -49,27 +48,22 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Wed, 09 Dec 2026 19:06:09 GMT",
-        "Age": "246",
+        "Date": "Wed, 09 Dec 2026 20:25:20 GMT",
+        "Age": "348",
         "Last-Modified": null
       },
       "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trending News Earnings All DIA 0.52% SPY 0.53% QQQ 0.12% Trend",
-        ") -$0.3776 P/B 10.38 Rev/Employee - Earnings Feb 09 42 Bearish Sentiment How do you feel about SPCX? Bullish Bearish WallStreetDiablo 17h ago ",
-        "eb 09 42 Bearish Sentiment How do you feel about SPCX? Bullish Bearish WallStreetDiablo 17h ago $SPCX $NVDA bears will suffer the greatest def",
-        " Bearish Sentiment How do you feel about SPCX? Bullish Bearish WallStreetDiablo 17h ago $SPCX $NVDA bears will suffer the greatest defeat ever",
-        " and skip ground permitting. 5 Bucephalus 2h ago $SPCX Bullish but new traders:be aware.\nNote how the stock has behaved historically at this p",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trending News Earnings All DIA 0.65% SPY 0.73% QQQ 0.43% Trend",
+        ") -$0.3776 P/B 10.38 Rev/Employee - Earnings Feb 09 43 Bearish Sentiment How do you feel about SPCX? Bullish Bearish Bee4ev 5h ago $SPCX Never",
+        "eb 09 43 Bearish Sentiment How do you feel about SPCX? Bullish Bearish Bee4ev 5h ago $SPCX Never short what you see as a sure thing. The large",
+        " Bearish Sentiment How do you feel about SPCX? Bullish Bearish Bee4ev 5h ago $SPCX Never short what you see as a sure thing. The large brokera",
+        "lds a combined 30,221 $BTC.X 4 Bucephalus 3h ago $SPCX Bullish but new traders:be aware.\nNote how the stock has behaved historically at this p",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trendi",
-        "mbol SPCX Exchange: NASDAQ · Updated 02:00 PM EST SPCX SpaceX $137.10 $1.98 (1.46%) Today 1 1 6 , 5 3 4 Why is SPCX up? News · Rocket Lab, OH",
+        "mbol SPCX Exchange: NASDAQ · Updated 03:17 PM EST SPCX SpaceX $137.79 $2.67 (1.97%) Today 1 1 6 , 5 3 9 Why is SPCX up? News · Rocket Lab, OH",
         "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite ",
         "o BNP Paribas Says Wall Street Is Too Optimistic About SpaceX’s Launch Capacity From 2029 — Firm Sees Around 25% Downside In SPCX Stock $SPCX",
-        "bid strong and can spill into related small caps. $ANT Anthropic post-IPO is still the purest AI model play on the board. Lock-up dynamics and C",
-        " than human to human. 1 3 PhishTourFunds 15h ago $SPCX SpaceX has the power to grow. It's on track for 3 GW of AI power by the end of 2026 an",
-        " GW. Most US grid projects add about 500 MW at a time. SpaceX saw the power bottleneck coming and built its own equipment a year early. 1 3 Y",
-        "nvestor sice 1992. 5 PhishTourFunds 15h ago $SPCX Only SpaceX can launch data centers to space. Rivals want orbital AI too, but they don't ha",
-        "ty Stocktwits Google's Top Stories, Searches for 2026: SpaceX IPO, Jensen Huang, Gold Top Financial Terms Benzinga Loading... Top Discussions",
-        "? 95 148 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "? 95 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -79,16 +73,15 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Wed, 09 Dec 2026 19:06:09 GMT",
-        "Age": "27",
+        "Date": "Wed, 09 Dec 2026 20:25:20 GMT",
+        "Age": "232",
         "Last-Modified": null
       },
       "evidence": [
-        "ov 17 52 Neutral Sentiment How do you feel about NVDA? Bullish Bearish Alfabravocharlie 1h ago $NVDA Betting against NVDA is actually betting ",
-        " Neutral Sentiment How do you feel about NVDA? Bullish Bearish Alfabravocharlie 1h ago $NVDA Betting against NVDA is actually betting against ",
+        "ov 17 51 Neutral Sentiment How do you feel about NVDA? Bullish Bearish Tezzy 24m ago $NVDA At this rate they might actually release the full u",
+        " Neutral Sentiment How do you feel about NVDA? Bullish Bearish Tezzy 24m ago $NVDA At this rate they might actually release the full unredacte",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
-        "🌐 85% of data center revenue comes from outside OpenAI/Anthropic 1 2 Augie84 55m ago $NVDA These lonely Bears here love to spin everything- it’s",
-        "? 95 148 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "? 95 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -98,22 +91,23 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Wed, 09 Dec 2026 19:06:11 GMT",
+        "Date": "Wed, 09 Dec 2026 20:25:21 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 4968.00热度 +0.90% 加自选 2 美光科技 MU 309",
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 4968.00热度 +0.90% 加自选 2 美光科技 MU 3097.00热度 +8.92% 加自选 3 Anthropic ANT 1048.0",
-        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 4968.00热度 +0.90% 加自选 2 美光科技 MU 3097.00热度 +8.92% 加自选 3 Anthropic ANT 1048.00热度 +1.40% 加自选 ",
-        "票 1小时 1 英伟达 NVDA 4968.00热度 +0.90% 加自选 2 美光科技 MU 3097.00热度 +8.92% 加自选 3 Anthropic ANT 1048.00热度 +1.40% 加自选 4 闪迪 SNDK 983.00热度 +2.30% 加自选 5",
-        " 4968.00热度 +0.90% 加自选 2 美光科技 MU 3097.00热度 +8.92% 加自选 3 Anthropic ANT 1048.00热度 +1.40% 加自选 4 闪迪 SNDK 983.00热度 +2.30% 加自选 5 宁德时代 SZ300750 886.00热度",
-        " 2 美光科技 MU 3097.00热度 +8.92% 加自选 3 Anthropic ANT 1048.00热度 +1.40% 加自选 4 闪迪 SNDK 983.00热度 +2.30% 加自选 5 宁德时代 SZ300750 886.00热度 -0.83% 加自选 6 ",
-        "选 3 Anthropic ANT 1048.00热度 +1.40% 加自选 4 闪迪 SNDK 983.00热度 +2.30% 加自选 5 宁德时代 SZ300750 886.00热度 -0.83% 加自选 6 特斯拉 TSLA 768.00热度 -3.34% 加自选 7",
-        "自选 4 闪迪 SNDK 983.00热度 +2.30% 加自选 5 宁德时代 SZ300750 886.00热度 -0.83% 加自选 6 特斯拉 TSLA 768.00热度 -3.34% 加自选 7 SK海力士 SKHY 738.00热度 +2.15% 加自选 8 微软",
-        "选 5 宁德时代 SZ300750 886.00热度 -0.83% 加自选 6 特斯拉 TSLA 768.00热度 -3.34% 加自选 7 SK海力士 SKHY 738.00热度 +2.15% 加自选 8 微软 MSFT 605.00热度 -4.26% 加自选 打开雪球A",
-        " 加自选 6 特斯拉 TSLA 768.00热度 -3.34% 加自选 7 SK海力士 SKHY 738.00热度 +2.15% 加自选 8 微软 MSFT 605.00热度 -4.26% 加自选 打开雪球APP",
-        "% 加自选 7 SK海力士 SKHY 738.00热度 +2.15% 加自选 8 微软 MSFT 605.00热度 -4.26% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 7037.00热度 +0.11% 加自选 2 美光科技 MU 405",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 7037.00热度 +0.11% 加自选 2 美光科技 MU 4052.00热度 +7.38% 加自选 3 Anthropic ANT 1749.0",
+        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 7037.00热度 +0.11% 加自选 2 美光科技 MU 4052.00热度 +7.38% 加自选 3 Anthropic ANT 1749.00热度 +1.84% 加自选 ",
+        "票 1小时 1 英伟达 NVDA 7037.00热度 +0.11% 加自选 2 美光科技 MU 4052.00热度 +7.38% 加自选 3 Anthropic ANT 1749.00热度 +1.84% 加自选 4 特斯拉 TSLA 1642.00热度 -4.21% 加自选",
+        " 7037.00热度 +0.11% 加自选 2 美光科技 MU 4052.00热度 +7.38% 加自选 3 Anthropic ANT 1749.00热度 +1.84% 加自选 4 特斯拉 TSLA 1642.00热度 -4.21% 加自选 5 闪迪 SNDK 1591.00热度 +0",
+        " 2 美光科技 MU 4052.00热度 +7.38% 加自选 3 Anthropic ANT 1749.00热度 +1.84% 加自选 4 特斯拉 TSLA 1642.00热度 -4.21% 加自选 5 闪迪 SNDK 1591.00热度 +0.39% 加自选 6 SK海",
+        "3 Anthropic ANT 1749.00热度 +1.84% 加自选 4 特斯拉 TSLA 1642.00热度 -4.21% 加自选 5 闪迪 SNDK 1591.00热度 +0.39% 加自选 6 SK海力士 SKHY 1139.00热度 +1.44% 加自选 7 微",
+        "% 加自选 4 特斯拉 TSLA 1642.00热度 -4.21% 加自选 5 闪迪 SNDK 1591.00热度 +0.39% 加自选 6 SK海力士 SKHY 1139.00热度 +1.44% 加自选 7 微软 MSFT 1095.00热度 -4.54% 加自选 8 S",
+        "加自选 5 闪迪 SNDK 1591.00热度 +0.39% 加自选 6 SK海力士 SKHY 1139.00热度 +1.44% 加自选 7 微软 MSFT 1095.00热度 -4.54% 加自选 8 SpaceX SPCX 783.00热度 +1.58% 加自选 打开雪",
+        "加自选 6 SK海力士 SKHY 1139.00热度 +1.44% 加自选 7 微软 MSFT 1095.00热度 -4.54% 加自选 8 SpaceX SPCX 783.00热度 +1.58% 加自选 打开雪球APP",
+        " 1139.00热度 +1.44% 加自选 7 微软 MSFT 1095.00热度 -4.54% 加自选 8 SpaceX SPCX 783.00热度 +1.58% 加自选 打开雪球APP",
+        "加自选 7 微软 MSFT 1095.00热度 -4.54% 加自选 8 SpaceX SPCX 783.00热度 +1.58% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
