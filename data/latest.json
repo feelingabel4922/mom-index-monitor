@@ -1,13 +1,13 @@
 {
-  "retrieved_at": "2026-12-10T10:09:33.106774+00:00",
+  "retrieved_at": "2026-12-10T11:51:01.540479+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Thu, 10 Dec 2026 10:09:33 GMT",
-        "Age": "379",
+        "Date": "Thu, 10 Dec 2026 11:51:01 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
@@ -16,11 +16,11 @@
         "6 Bearish Sentiment How do you feel about ANT? Bullish Bearish Link your Stocktwits account Ask your agent for live sentiment, watchers, trend",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Use App AI Agent Trending ",
-        "Symbol ANT Exchange: NASDAQ · Updated 04:51 AM EST ANT Anthropic $119.32 $0.85 (0.72%) Pre-Market Prev Close $118.47 5 0 , 9 9 9 News · AVGO Sto",
-        "Quarter 5 0 , 9 9 9 Mkt Cap $1.56T Vol 1.22M About ANT Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
+        "Symbol ANT Exchange: NASDAQ · Updated 06:45 AM EST ANT Anthropic $120.00 $1.53 (1.29%) Pre-Market Prev Close $118.47 5 1 , 0 1 5 News · Stock Fu",
+        "n Focus 5 1 , 0 1 5 Mkt Cap $1.56T Vol 1.65M About ANT Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
         "collaboration with academia, industry, and government. Anthropic offers AI models under the Claude brand, tailored for use cases such as complex",
-        " Be Independent' Benzinga Ross Gerber Praises Rivian's Anthropic Claude Integration, Takes a Swipe at Tesla: 'Love the Direction' Benzinga Loadi",
-        "? 97 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "er Fed Decision — AAPL, ADBE, AVGO In Focus Stocktwits Anthropic president is 'extremely confident' none of her direct reports are having an aff",
+        "? 98 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -30,15 +30,15 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Thu, 10 Dec 2026 10:09:33 GMT",
-        "Age": "141",
+        "Date": "Thu, 10 Dec 2026 11:51:01 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "10.74M 50 Neutral Sentiment How do you feel about GLD? Bullish Bearish sshadaab 12h ago $GLD $SLV noteworthy action given a .25 hike and more ",
-        "0 Neutral Sentiment How do you feel about GLD? Bullish Bearish sshadaab 12h ago $GLD $SLV noteworthy action given a .25 hike and more coming  ",
+        "10.74M 50 Neutral Sentiment How do you feel about GLD? Bullish Bearish sshadaab 14h ago $GLD $SLV noteworthy action given a .25 hike and more ",
+        "0 Neutral Sentiment How do you feel about GLD? Bullish Bearish sshadaab 14h ago $GLD $SLV noteworthy action given a .25 hike and more coming  ",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
-        "? 97 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "? 98 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -48,31 +48,28 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Thu, 10 Dec 2026 10:09:33 GMT",
-        "Age": "99",
+        "Date": "Thu, 10 Dec 2026 11:51:01 GMT",
+        "Age": "339",
         "Last-Modified": null
       },
       "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trending News Earnings All DIA 0.69% SPY 0.66% QQQ 1.07% Trend",
-        ") -$0.3776 P/B 10.60 Rev/Employee - Earnings Feb 09 39 Bearish Sentiment How do you feel about SPCX? Bullish Bearish Canoo2 9h ago $SPCX Beaut",
-        "eb 09 39 Bearish Sentiment How do you feel about SPCX? Bullish Bearish Canoo2 9h ago $SPCX Beautiful volume and chart !    \n\nLook at this set ",
-        " Bearish Sentiment How do you feel about SPCX? Bullish Bearish Canoo2 9h ago $SPCX Beautiful volume and chart !    \n\nLook at this set up!    \n",
-        "2 2h ago $SPCX Biggest news of the day. \n\nNothing more bullish.   \n\nThis is a big deal. \n\nRecap.   Texas approved.  Arizona approved and NScal",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trending News Earnings All DIA 0.64% SPY 0.61% QQQ 0.82% Trend",
+        ") -$0.3776 P/B 10.60 Rev/Employee - Earnings Feb 09 39 Bearish Sentiment How do you feel about SPCX? Bullish Bearish Canoo2 11h ago $SPCX Beau",
+        "eb 09 39 Bearish Sentiment How do you feel about SPCX? Bullish Bearish Canoo2 11h ago $SPCX Beautiful volume and chart !    \n\nLook at this set",
+        " Bearish Sentiment How do you feel about SPCX? Bullish Bearish Canoo2 11h ago $SPCX Beautiful volume and chart !    \n\nLook at this set up!    ",
+        "2 4h ago $SPCX Biggest news of the day. \n\nNothing more bullish.   \n\nThis is a big deal. \n\nRecap.   Texas approved.  Arizona approved and NScal",
         "  Down to sub $20 in the next few weeks.  I hate being bearish but there is too much competition that is vertically integrated ( $SPCX , $AMZN",
-        "be $108. $88. $78. Not $138 4 Bucephalus 17h ago $SPCX Bullish but new traders:be aware.\nNote how the stock has behaved historically at this p",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Use App AI Agent Trendi",
-        "mbol SPCX Exchange: NASDAQ · Updated 05:06 AM EST SPCX SpaceX $138.80 $0.82 (0.59%) Pre-Market Prev Close $137.98 1 1 6 , 5 6 6 Trending #10 ",
-        " #10 See Why News · SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus 1 1 6 , 5 6 6 Earnings ",
+        "mbol SPCX Exchange: NASDAQ · Updated 06:41 AM EST SPCX SpaceX $138.97 $0.99 (0.72%) Pre-Market Prev Close $137.98 1 1 6 , 5 7 4 News · Stock ",
         "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite ",
         "ise County Planning and Zoning Commission has approved SpaceX’s proposed $50+ billion, 6 GW AI data center in Arizona — a major milestone tow",
+        "his trade appart! 2 1 Rockoe 2h ago $SPCX Im long with SpaceX, so stock price doest mean anything to me for another ten years. But one thing ",
+        "s. But one thing i know, i wouldnt want to be shorting SpaceX right now 5 TRLG 4h ago $SPCX Cochise county coming in for the 7-2 win!! SpaceX",
         "h ago $SPCX Cochise county coming in for the 7-2 win!! SpaceX data center moving forward. There are a few crazies threatening to vandalize it",
-        " any compute?” \n \nCompute pricing is now running above SpaceX's previously cited range of $30 to $50 per watt, w/ the company seeing payback ",
-        "if compute pricing were to change six months from now, SpaceX could have already recovered most, if not all, of its investment. Show More 3 L",
-        "test SPCX News View SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus Stocktwits SpaceX (SPCX",
-        "roval For $50B Arizona Supercomputer Campus Stocktwits SpaceX (SPCX) - What Are Investment Firms Saying About This Stock? MarketBeat Elon Mus",
-        " Firms Saying About This Stock? MarketBeat Elon Musk's SpaceX Accuses AT&T of 'Laughable Conspiracy' to Block Starlink's Wireless Expansion: ",
-        "? 97 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "aresan 2h ago $SPCX SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus https://stocktwits.com/",
+        " Stocktwits 'Game of High-Stakes Poker': Dan Ives Says SpaceX Could Get Tesla at a Lower Price Benzinga Loading... Top Discussions Stocktwits",
+        "? 98 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -82,17 +79,17 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Thu, 10 Dec 2026 10:09:33 GMT",
-        "Age": "283",
+        "Date": "Thu, 10 Dec 2026 11:51:01 GMT",
+        "Age": "865",
         "Last-Modified": null
       },
       "evidence": [
-        "/B 14.01 Rev/Employee $5,141,380.95 Earnings Nov 17 43 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Kadorai 4h ago $NVDA The ",
-        "ov 17 43 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Kadorai 4h ago $NVDA The U.S. market, in its entirety, is the most corr",
-        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Kadorai 4h ago $NVDA The U.S. market, in its entirety, is the most corrupt and ",
-        "hey try to put this blunder in the past. \n\nThink long. Bullish 9 CrescentTrader 6h ago $NVDA You should NEVER short literally the most PROFITA",
+        "/B 14.01 Rev/Employee $5,141,380.95 Earnings Nov 17 42 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Kadorai 6h ago $NVDA The ",
+        "ov 17 42 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Kadorai 6h ago $NVDA The U.S. market, in its entirety, is the most corr",
+        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Kadorai 6h ago $NVDA The U.S. market, in its entirety, is the most corrupt and ",
+        "l early Jan.  If gov't takes NVDA stake it's obviously bullish, but otherwise recovery and trust need to be earned slowly. 7 AOB1992 1h ago $N",
         " Stocktwits account Ask your agent for live sentiment, watchers, trending tickers, and news. ChatGPT Link ChatGPT to Stocktwits Claude Link Cla",
-        "? 97 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
+        "? 98 149 31.5K votes StocktwitsPolls Tesla ($TSLA) and SpaceX ($SPCX) just ended merger talks over valuation. Is this good or bad for Tesla s"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -102,21 +99,21 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Thu, 10 Dec 2026 10:09:34 GMT",
+        "Date": "Thu, 10 Dec 2026 11:51:03 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 5853.00热度 +2.28% 加自选 2 科创半导体ETF华夏 ",
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 5853.00热度 +2.28% 加自选 2 科创半导体ETF华夏 SH588170 5539.00热度 +2.21% 加自选 3 会稽山 SH60",
-        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 5853.00热度 +2.28% 加自选 2 科创半导体ETF华夏 SH588170 5539.00热度 +2.21% 加自选 3 会稽山 SH601579 4675.00热度 ",
-        "NVDA 5853.00热度 +2.28% 加自选 2 科创半导体ETF华夏 SH588170 5539.00热度 +2.21% 加自选 3 会稽山 SH601579 4675.00热度 +9.98% 加自选 4 中国石油 SH601857 4292.00热度 -4.99%",
-        "华夏 SH588170 5539.00热度 +2.21% 加自选 3 会稽山 SH601579 4675.00热度 +9.98% 加自选 4 中国石油 SH601857 4292.00热度 -4.99% 加自选 5 中科飞测 SH688361 3055.00热度 +1.60",
-        "山 SH601579 4675.00热度 +9.98% 加自选 4 中国石油 SH601857 4292.00热度 -4.99% 加自选 5 中科飞测 SH688361 3055.00热度 +1.60% 加自选 6 1 宁德时代 SZ300750 2668.00热度 +1.",
-        "油 SH601857 4292.00热度 -4.99% 加自选 5 中科飞测 SH688361 3055.00热度 +1.60% 加自选 6 1 宁德时代 SZ300750 2668.00热度 +1.27% 加自选 7 1 中际旭创 SZ300308 2623.00热度 +",
-        "SH688361 3055.00热度 +1.60% 加自选 6 1 宁德时代 SZ300750 2668.00热度 +1.27% 加自选 7 1 中际旭创 SZ300308 2623.00热度 +2.23% 加自选 8 常山北明 SZ000158 2326.00热度 +0.",
-        "SZ300750 2668.00热度 +1.27% 加自选 7 1 中际旭创 SZ300308 2623.00热度 +2.23% 加自选 8 常山北明 SZ000158 2326.00热度 +0.59% 加自选 打开雪球APP",
-        "创 SZ300308 2623.00热度 +2.23% 加自选 8 常山北明 SZ000158 2326.00热度 +0.59% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 1.04万热度 +2.28% 加自选 2 中国石油 SH601857",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 1.04万热度 +2.28% 加自选 2 中国石油 SH601857 5595.00热度 -4.99% 加自选 3 科创半导体ETF华夏 SH588",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 1.04万热度 +2.28% 加自选 2 中国石油 SH601857 5595.00热度 -4.99% 加自选 3 科创半导体ETF华夏 SH588170 4209.00热度",
+        "时 1 英伟达 NVDA 1.04万热度 +2.28% 加自选 2 中国石油 SH601857 5595.00热度 -4.99% 加自选 3 科创半导体ETF华夏 SH588170 4209.00热度 +2.21% 加自选 4 会稽山 SH601579 3210.00热度 ",
+        "1857 5595.00热度 -4.99% 加自选 3 科创半导体ETF华夏 SH588170 4209.00热度 +2.21% 加自选 4 会稽山 SH601579 3210.00热度 +9.98% 加自选 5 中科飞测 SH688361 2604.00热度 +1.60%",
+        "华夏 SH588170 4209.00热度 +2.21% 加自选 4 会稽山 SH601579 3210.00热度 +9.98% 加自选 5 中科飞测 SH688361 2604.00热度 +1.60% 加自选 6 1 中远海控 SH601919 2390.00热度 -1.",
+        "山 SH601579 3210.00热度 +9.98% 加自选 5 中科飞测 SH688361 2604.00热度 +1.60% 加自选 6 1 中远海控 SH601919 2390.00热度 -1.52% 加自选 7 1 宁德时代 SZ300750 2379.00热度 +",
+        "SH688361 2604.00热度 +1.60% 加自选 6 1 中远海控 SH601919 2390.00热度 -1.52% 加自选 7 1 宁德时代 SZ300750 2379.00热度 +1.27% 加自选 8 常山北明 SZ000158 2153.00热度 +0.",
+        "SH601919 2390.00热度 -1.52% 加自选 7 1 宁德时代 SZ300750 2379.00热度 +1.27% 加自选 8 常山北明 SZ000158 2153.00热度 +0.59% 加自选 打开雪球APP",
+        "代 SZ300750 2379.00热度 +1.27% 加自选 8 常山北明 SZ000158 2153.00热度 +0.59% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
