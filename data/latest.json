@@ -1,47 +1,164 @@
 {
-  "retrieved_at": "2026-12-16T21:43:06.695215+00:00",
+  "retrieved_at": "2026-12-16T22:40:01.049347+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
-      "status": "failed",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "page_fetched",
+      "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
+      "http_headers": {
+        "Date": "Wed, 16 Dec 2026 22:40:01 GMT",
+        "Age": null,
+        "Last-Modified": null
+      },
+      "evidence": [
+        "losed $131.40 $1.39 (1.06%) After Hours 5 2 , 4 6 2 37 Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
+        " 4 6 2 37 Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 52,462 investors",
+        "7 Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 52,462 investors are wat",
+        "dump it and walk away with people's hard earned money. Bearish 4 14 Edge Etrading Yesterday $ANT i cant belive people still chasing buying thi",
+        "l chasing buying this crap  \n \nlol ....  WONT END WELL Bearish 7 2 25 Sub_Zero0 3h ago $ANT see you next week Bearish 2 1 7 stockguru098 1h ag",
+        "Bearish 7 2 25 Sub_Zero0 3h ago $ANT see you next week Bearish 2 1 7 stockguru098 1h ago $ANT there actually\nGoing for $135 after hours confir",
+        "\nGoing for $135 after hours confirmation tomorrow $140 Bullish 1 7 Sub_Zero0 2h ago $ANT this close is confirmed now. Fk this POS stock. It is",
+        " is trying to liquidate me but I’m not going anywhere! Bearish Sub_Zero0 3h ago $ANT see you next week Bearish 2 6 Latest ANT News OpenAI Weig",
+        "where! Bearish Sub_Zero0 3h ago $ANT see you next week Bearish 2 6 Latest ANT News OpenAI Weighs Spring Debut As Executives Reportedly Eye Feb",
+        "or downtrend confirmation to load puts on this garbage Bearish 2 6 Ninernation009 1h ago $ANT I think this dumps by friday! Bearish 1 7 gold_t",
+        "nernation009 1h ago $ANT I think this dumps by friday! Bearish 1 7 gold_teeth 3h ago $ANT 2 trillion market cap but needs to borrow 17 billion",
+        "2 1 8 WhaleStreetInc 3h ago You’ve been warned on $ANT Bearish 1 1 7 Frankthetank007 4h ago $ANT imagine ANT goes up because it’s going to bor",
+        "he public like this? Bankers are parasites to society. Bearish 2 7 LongBallLarry 1h ago $ANT hanging man reversal candle on the daily, buyers ",
+        "versal candle on the daily, buyers losing control. Oof Bearish 1 6 Related Symbols MSFT Microsoft Corp PLTR Palantir Technologies Inc SNAP Sna",
+        "r5522775 1h ago $ANT hanging man confirmation by close Bearish 1 6 Juicy_John 6h ago $ANT who thought buying this in the $130’s was a good ide",
+        "who thought buying this in the $130’s was a good idea? Bearish 1 9 Yukonv4v 59m ago $ANT All this guy does is post memes and carton clips lol ",
+        "mes and carton clips lol Never a  trade. Just a troll! Bearish 40oz_CAviar 1h ago $ANT THE ONLY BULLS LEFT \n\n🚀🐂🚀🍾🚀🟠🐂🟠🟠🐂🍾🍾🚀🚀🟠🟠🟠🐂🐂🚀🍾🚀🐂🟠🟠🐂🐂🚀🍾🍾🚀🚀🐂",
+        "🚀🍾🚀🟠🐂🟠🟠🐂🍾🍾🚀🚀🟠🟠🟠🐂🐂🚀🍾🚀🐂🟠🟠🐂🐂🚀🍾🍾🚀🚀🐂🟠🐂🐂🚀🍾🍾🍾🍾🐂🟠🟠🟠🚀🍾🍾🚀🐂🐂🐂🐂🟠🐂🍾 Bullish 2 3 bladejb 3h ago $ANT double top. Be careful Bearish 1 6 Lee101 6h ago $ANT n",
+        "Bullish 2 3 bladejb 3h ago $ANT double top. Be careful Bearish 1 6 Lee101 6h ago $ANT next stop $110's then under $100 next week is where the ",
+        " next week is where the real panic selling will begin. Bearish 10 saladman777 6h ago $ANT $ANT This is a personal letter to the retail bulls. ",
+        "traight face and how the daily charts move that you’re bullish for the future. The chart screams pump and dump. You might be laughing good now",
+        "now but in the end the bears will have the last laugh. Bearish 1 1 7 RageKage22 1h ago $ANT don't love that it continues to push higher, but f",
+        " you are able to lock some solid gains after this run. Bearish 6 TyDe 2h ago $ANT if you didn’t get today’s warning sign to sell well you dese",
+        "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Home Trending News Earning"
+      ],
+      "sentiment": null,
+      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
     },
     "GLD": {
       "url": "https://stocktwits.com/symbol/GLD",
-      "status": "failed",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "page_fetched",
+      "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
+      "http_headers": {
+        "Date": "Wed, 16 Dec 2026 22:40:01 GMT",
+        "Age": "235",
+        "Last-Modified": null
+      },
+      "evidence": [
+        "losed $335.09 $0.07 (0.02%) After Hours 9 7 , 8 2 9 37 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Po",
+        " 8 2 9 37 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,829 investors",
+        "7 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,829 investors are wat",
+        "F YOU HELD TILL ZERO \n\nTURN MY POST NOTIFICATIONS ON!🔔 Bullish SNIPER_ALERT 7h ago $GLD 334C ODTE MID $0.59 2 SNIPER_ALERT 7h ago $GLD 334C OD",
+        " MID $0.59 4 2 OmegaCapital 3h ago $GLD Tide’s turning Bullish 1 SNIPER_ALERT 6h ago $GLD $GLD is BACK TO BE IF YOU HELD\n\nTURN MY POST NOTIFIC",
+        "ACK TO BE IF YOU HELD\n\nTURN MY POST NOTIFICATIONS ON!🔔 Bullish SNIPER_ALERT 7h ago $GLD 334C ODTE MID $0.59 1 1 InfinityVenom 5h ago $GLD with",
+        "this not 1000? shiny rock will be our fallback plan... Bullish 1 Latest GLD News 'I don't trust U.S. fiat currency' Outgoing Texas comptroller",
+        "\n-66% LOSS!🔴\n\nIM OUT \n\nTURN MY POST NOTIFICATIONS ON!🔔 Bearish SNIPER_ALERT 7h ago $GLD 334C ODTE MID $0.59 1 OmegaCapital 6h ago $GLD alright",
+        "ad trades than over exuberance gets you into good ones Bullish 1 OmegaCapital 6h ago $GLD last thing we want to see for confirmation is DXY re",
+        "firmation is DXY reverse hard off of 106.5. Stay tuned Bullish 1 OmegaCapital 6h ago $GLD alright, I think that’s the buy signal Bullish 1 Mat",
+        "tal 6h ago $GLD alright, I think that’s the buy signal Bullish 1 Matth4550 2h ago $GLD will close Green guys!!! 1 Magaman2024 3h ago $GLD Fed ",
+        "g\" is likely needed in 2027 to combat sticky inflation Bearish Related Symbols BTC Bitcoin SPY SPDR S&P 500 ETF Trust DOGE Dogecoin QQQ Invesc",
+        "ng cash hours…but might see the reversal in overnight. Bullish OmegaCapital 9h ago $GLD USD making fresh 52wk highs doesn’t flash bullish here",
+        " 9h ago $GLD USD making fresh 52wk highs doesn’t flash bullish here. Saw a short term bounce yesterday and took advantage on the way up, but t",
+        "vantage on the way up, but trend/trade still very much bearish here for now Bearish 1 NatoshiSakomato 12h ago $GLD My focking father-in-law bo",
+        ", but trend/trade still very much bearish here for now Bearish 1 NatoshiSakomato 12h ago $GLD My focking father-in-law bought this at the top ",
+        "ps dumping since then…\n\nThis bastard is a cursed man ! Bearish 1 2 mpg5263 3h ago $GLD funny how retards only buy paper gold/calls and expect ",
+        "enough is enough!  Going to be 1500 an ounce by Easter Bearish 1 OmegaCapital 7h ago $GLD I wanna be bullish here, but the signal isn’t tellin",
+        "y Easter Bearish 1 OmegaCapital 7h ago $GLD I wanna be bullish here, but the signal isn’t telling me to jump in yet. Getting close though 2 To"
+      ],
+      "sentiment": null,
+      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
     },
     "SPCX": {
       "url": "https://stocktwits.com/symbol/SPCX",
-      "status": "failed",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "page_fetched",
+      "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
+      "http_headers": {
+        "Date": "Wed, 16 Dec 2026 22:40:01 GMT",
+        "Age": "328",
+        "Last-Modified": null
+      },
+      "evidence": [
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now LEN WULF ",
+        "9 8 5 54 Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
+        " Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 116,985",
+        "ming directly for Elon. benzinga.com/markets/tech/2... Bearish Elizabeth Warren Targets AI Data Centers With New Electricity Tax, Says Bill Co",
+        " you should just invest in bonds, treasuries, and CD’s Bullish 2 9 ronz1972 5h ago $SPCX The left hates the people that actually produce. Bull",
+        "$SPCX The left hates the people that actually produce. Bullish 2 1 11 Crabber 3h ago $SPCX for every dollar it goes up at 10,000 bucks in the ",
+        "ng them daily. Crazy world. Don’t stifle intelligence! Bullish Show More 8 Latest SPCX News OpenAI Weighs Spring Debut As Executives Reportedl",
+        "is tomorrow and Friday before SUNDAY  Historic EVENT 🚀 Bullish 2 2 4 RichieBaumer 6h ago $SPCX buy the dip folks Bullish 2 8 Traidn 9h ago $SP",
+        "lish 2 2 4 RichieBaumer 6h ago $SPCX buy the dip folks Bullish 2 8 Traidn 9h ago $SPCX Bulls swore this couldn't happen. x.com/macropaperr/sta",
+        "e this couldn't happen. x.com/macropaperr/status/21... Bearish The Macro Paper on X (formerly Twitter): \"BREAKING:🇺🇸 Democrats have introduced",
+        "026. 1 4 Augie84 2h ago $SPCX impress us all at $152.. Bullish 6 Kabaflex 2h ago $SPCX 146.88@ CLOSING..... YOUVE BEEN TOLD Bearish 6 RichieBa",
+        "flex 2h ago $SPCX 146.88@ CLOSING..... YOUVE BEEN TOLD Bearish 6 RichieBaumer 2h ago $SPCX we milked her dry boys.  Until next time 🫡 Bullish ",
+        "h ago $SPCX we milked her dry boys.  Until next time 🫡 Bullish 2 3 Related Symbols ASTS AST SpaceMobile Inc IQST iQSTEL Inc COUV Corporate Uni",
+        " 3h ago $SPCX today has power hour written all over it Bullish 1 5 Canoo2 3h ago $SPCX Now who had balls if steel and bought more?   \n\n27 more",
+        " and sold this morning!  We know some of you did!  \n\n. Bullish 3 4 Jp4025 3h ago $SPCX this mother fuker it’s too weird to me unbelievable!!! ",
+        "ird to me unbelievable!!! wtf is wrong with this Stock Bullish 2 4 Miracolo 1h ago $SPCX Need to close red today because it’s been green for w",
+        "cause it’s been green for weeks. Time to pump tomorrow Bullish 5 Augie84 1h ago $SPCX OK — time for the pop let’s go! Bullish 5 Augie84 6h ago",
+        "5 Augie84 1h ago $SPCX OK — time for the pop let’s go! Bullish 5 Augie84 6h ago $SPCX Go ahead sell - That is the intent of this drop. Then yo",
+        "rop. Then you kick your own ass and buy back at $165 😎 Bullish 8 eu_lern 5h ago $SPCX MASSIVE UNUSUAL CALL FLOW COMING IN BANK IT! Bullish 7 Q",
+        "ago $SPCX MASSIVE UNUSUAL CALL FLOW COMING IN BANK IT! Bullish 7 Quicks 16h ago $SPCX People need to put their hate for Elon to the side if th",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earn",
+        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $147.31 $2.04 (1.37%) Regular Hours · Closed $147.21 $0.10 (0.07%) After Hours ",
+        "edly Eye February IPO Filing Stocktwits Bernstein Says SpaceX Will Generate $792 Billion in Revenue by 2031. Here's What a $5,000 Investment ",
+        "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite "
+      ],
+      "sentiment": null,
+      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
     },
     "NVDA": {
       "url": "https://stocktwits.com/symbol/NVDA",
-      "status": "failed",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "page_fetched",
+      "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
+      "http_headers": {
+        "Date": "Wed, 16 Dec 2026 22:40:01 GMT",
+        "Age": "62",
+        "Last-Modified": null
+      },
+      "evidence": [
+        "sed $123.28 $1.08 (0.88%) After Hours 7 0 4 , 0 7 0 61 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
+        "0 7 0 61 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
+        " Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 704,070",
+        "jr 10h ago $NVDA We need a CEO that has never had sex. Bullish 31 5 84 Cardwizard Yesterday $NVDA so let me see if I understand this correctly",
+        "here for the huge return not 100K. Talking 2-3M return Bullish 5 37 Latest NVDA News Michael Burry Flips On Nvidia With Long Calls While Doubl",
+        "rice action as long as I can take lows to the position Bullish 1 38 IfeelLiketruman 5h ago $NVDA a woman illegally claiming to be an American ",
+        "erican Indian will be questioning Lutnick tomorrow.... Bullish 10 19 Lifetime Steve_TheBull_Rogers Yesterday $NVDA MORGAN STANLEY REITERATES 2",
+        "ERWEIGHT RATING. SIGNALS 48% SELL OFF IS OVER DONE-WSJ Bullish 6 2 50 Mattm64_ 11h ago $NVDA you know a bottom is near when negative headlines",
+        "the stock price because all the weak hands have exited Bullish 2 31 SEVENXStheGOAT 7h ago $NVDA jensen huang's daily schedule 😂 5 25 Lifetime ",
+        "s really going on here \n \nBuying and holding into 2027 Bullish 10 40 Related Symbols AMD Advanced Micro Devices Inc MU Micron Technology Inc I",
+        "st?  NVDA complied with want they were expected to do. Bullish 9 1 11 TribalSublime 19h ago $NVDA The chart has officially flashed a small Hua",
+        "ially flashed a small Huang pattern...time to load up! Bullish 6 33 pnvoss 14h ago $NVDA Trump is my president. \n\nDemocrats trying to destroy ",
+        "o $NVDA ALL IN AT $118.80.  That's all I got.  ✌️ out! Bullish 6 1 14 Lifetime Steve_TheBull_Rogers 2h ago $NVDA Only bears left now are retai",
+        "he assignment \n \nSee you all in 2027 from FEB earnings Bullish 5 13 BIRDMANJK1 11h ago $NVDA what CEO of any company doesnt have MANY side pie"
+      ],
+      "sentiment": null,
+      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
     },
     "xueqiu": {
       "url": "https://ai.xueqiu.com/hot/stock",
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Wed, 16 Dec 2026 21:43:08 GMT",
+        "Date": "Wed, 16 Dec 2026 22:40:02 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 4847.00热度 +3.41% 加自选 2 闪迪 SNDK 215",
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 4847.00热度 +3.41% 加自选 2 闪迪 SNDK 2157.00热度 +11.87% 加自选 3 美光科技 MU 1909.00热度 +",
-        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 4847.00热度 +3.41% 加自选 2 闪迪 SNDK 2157.00热度 +11.87% 加自选 3 美光科技 MU 1909.00热度 +7.87% 加自选 4 Ant",
-        "票 1小时 1 英伟达 NVDA 4847.00热度 +3.41% 加自选 2 闪迪 SNDK 2157.00热度 +11.87% 加自选 3 美光科技 MU 1909.00热度 +7.87% 加自选 4 Anthropic ANT 1370.00热度 +1.69% 加自选",
-        "% 加自选 2 闪迪 SNDK 2157.00热度 +11.87% 加自选 3 美光科技 MU 1909.00热度 +7.87% 加自选 4 Anthropic ANT 1370.00热度 +1.69% 加自选 5 SK海力士 SKHY 1241.00热度 +9.27% 加",
-        "2157.00热度 +11.87% 加自选 3 美光科技 MU 1909.00热度 +7.87% 加自选 4 Anthropic ANT 1370.00热度 +1.69% 加自选 5 SK海力士 SKHY 1241.00热度 +9.27% 加自选 6 超威半导体 AMD 1022.00热",
-        " 3 美光科技 MU 1909.00热度 +7.87% 加自选 4 Anthropic ANT 1370.00热度 +1.69% 加自选 5 SK海力士 SKHY 1241.00热度 +9.27% 加自选 6 超威半导体 AMD 1022.00热度 +9.30% 加自选 7",
-        "Anthropic ANT 1370.00热度 +1.69% 加自选 5 SK海力士 SKHY 1241.00热度 +9.27% 加自选 6 超威半导体 AMD 1022.00热度 +9.30% 加自选 7 Lumentum控股 LITE 606.00热度 +7.72% 加",
-        "选 5 SK海力士 SKHY 1241.00热度 +9.27% 加自选 6 超威半导体 AMD 1022.00热度 +9.30% 加自选 7 Lumentum控股 LITE 606.00热度 +7.72% 加自选 8 1 特斯拉 TSLA 500.00热度 -0.72% 加",
-        "超威半导体 AMD 1022.00热度 +9.30% 加自选 7 Lumentum控股 LITE 606.00热度 +7.72% 加自选 8 1 特斯拉 TSLA 500.00热度 -0.72% 加自选 打开雪球APP",
-        "Lumentum控股 LITE 606.00热度 +7.72% 加自选 8 1 特斯拉 TSLA 500.00热度 -0.72% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6246.00热度 +3.41% 加自选 2 闪迪 SNDK 294",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6246.00热度 +3.41% 加自选 2 闪迪 SNDK 2942.00热度 +11.87% 加自选 3 美光科技 MU 2571.00热度 +",
+        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6246.00热度 +3.41% 加自选 2 闪迪 SNDK 2942.00热度 +11.87% 加自选 3 美光科技 MU 2571.00热度 +7.87% 加自选 4 Ant",
+        "票 1小时 1 英伟达 NVDA 6246.00热度 +3.41% 加自选 2 闪迪 SNDK 2942.00热度 +11.87% 加自选 3 美光科技 MU 2571.00热度 +7.87% 加自选 4 Anthropic ANT 1557.00热度 +1.69% 加自选",
+        "% 加自选 2 闪迪 SNDK 2942.00热度 +11.87% 加自选 3 美光科技 MU 2571.00热度 +7.87% 加自选 4 Anthropic ANT 1557.00热度 +1.69% 加自选 5 SK海力士 SKHY 1513.00热度 +9.27% 加",
+        "2942.00热度 +11.87% 加自选 3 美光科技 MU 2571.00热度 +7.87% 加自选 4 Anthropic ANT 1557.00热度 +1.69% 加自选 5 SK海力士 SKHY 1513.00热度 +9.27% 加自选 6 超威半导体 AMD 1112.00热",
+        " 3 美光科技 MU 2571.00热度 +7.87% 加自选 4 Anthropic ANT 1557.00热度 +1.69% 加自选 5 SK海力士 SKHY 1513.00热度 +9.27% 加自选 6 超威半导体 AMD 1112.00热度 +9.30% 加自选 7",
+        "Anthropic ANT 1557.00热度 +1.69% 加自选 5 SK海力士 SKHY 1513.00热度 +9.27% 加自选 6 超威半导体 AMD 1112.00热度 +9.30% 加自选 7 中际旭创 SZ300308 829.00热度 +6.41% 加自选",
+        "选 5 SK海力士 SKHY 1513.00热度 +9.27% 加自选 6 超威半导体 AMD 1112.00热度 +9.30% 加自选 7 中际旭创 SZ300308 829.00热度 +6.41% 加自选 8 常山北明 SZ000158 731.00热度 -10.02%",
+        "6 超威半导体 AMD 1112.00热度 +9.30% 加自选 7 中际旭创 SZ300308 829.00热度 +6.41% 加自选 8 常山北明 SZ000158 731.00热度 -10.02% 加自选 打开雪球APP",
+        "际旭创 SZ300308 829.00热度 +6.41% 加自选 8 常山北明 SZ000158 731.00热度 -10.02% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
