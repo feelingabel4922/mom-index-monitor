@@ -1,20 +1,20 @@
 {
-  "retrieved_at": "2026-12-23T18:53:53.987816+00:00",
+  "retrieved_at": "2026-12-23T19:50:08.101158+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Wed, 23 Dec 2026 18:53:54 GMT",
-        "Age": "288",
+        "Date": "Wed, 23 Dec 2026 19:50:08 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        " 2 5 3 49 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Feed News Fundamentals Futures Info",
-        "9 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Feed News Fundamentals Futures Info",
+        " 2 7 0 48 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Feed News Fundamentals Futures Info",
+        "8 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Feed News Fundamentals Futures Info",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Home Trending News Earning",
-        "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $151.91 $14.06 (10.20%) Regular Hours 5 5 , 2 5 3 49 Neutral Sentiment How do y"
+        "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $152.12 $14.27 (10.35%) Regular Hours 5 5 , 2 7 0 48 Neutral Sentiment How do y"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -24,22 +24,22 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Wed, 23 Dec 2026 18:53:54 GMT",
+        "Date": "Wed, 23 Dec 2026 19:50:08 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        " 8 7 9 48 Neutral Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,879 investors",
-        "8 Neutral Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,879 investors are wat",
-        "r of the year with 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 troncofish 2h ago $GLD Gold could go under 3000 bef",
-        "ith 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 troncofish 2h ago $GLD Gold could go under 3000 before the fed pivot.  The r",
+        " 8 7 7 47 Neutral Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,877 investors",
+        "7 Neutral Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,877 investors are wat",
+        "r of the year with 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 troncofish 3h ago $GLD Gold could go under 3000 bef",
+        "ith 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 troncofish 3h ago $GLD Gold could go under 3000 before the fed pivot.  The r",
         "ward a powerful downtrend, silver is in the same boat. Bearish 2 Related Symbols BTC Bitcoin SPY SPDR S&P 500 ETF Trust DOGE Dogecoin QQQ Inve",
-        " QQQ_Trader 12h ago $GLD $400 🎯after last hike \n\n 2027 Bullish thecuzzin 17h ago $GLD G/S Bullish goldsurvivalguide 17h ago $GLD NZ gold spot ",
-        "r last hike \n\n 2027 Bullish thecuzzin 17h ago $GLD G/S Bullish goldsurvivalguide 17h ago $GLD NZ gold spot rose from NZ$2,722/oz in July 2020 ",
-        "ll dump another 3% on hot PCE tomorrow.  We’re doomed! Bearish 2 TalkMarkets 18h ago XAU/USD Gold Key Support Zones And Trading Strategies \nMe",
-        "clear, but I wish I would know a rational explanation. Bearish 1 1 FasterTrader 20h ago $GLD UBS and TD Securities are calling for a return to",
-        " and TD Securities are calling for a return to $5,000, Bullish 1 FasterTrader 21h ago $GLD pop after hours Back to $500 Bullish 1 Top Discussi",
-        "FasterTrader 21h ago $GLD pop after hours Back to $500 Bullish 1 Top Discussions StocktwitsPolls Micron ($MU) reports earnings after the close"
+        " QQQ_Trader 13h ago $GLD $400 🎯after last hike \n\n 2027 Bullish thecuzzin 18h ago $GLD G/S Bullish goldsurvivalguide 18h ago $GLD NZ gold spot ",
+        "r last hike \n\n 2027 Bullish thecuzzin 18h ago $GLD G/S Bullish goldsurvivalguide 18h ago $GLD NZ gold spot rose from NZ$2,722/oz in July 2020 ",
+        "ll dump another 3% on hot PCE tomorrow.  We’re doomed! Bearish 2 TalkMarkets 19h ago XAU/USD Gold Key Support Zones And Trading Strategies \nMe",
+        "clear, but I wish I would know a rational explanation. Bearish 1 1 FasterTrader 21h ago $GLD UBS and TD Securities are calling for a return to",
+        " and TD Securities are calling for a return to $5,000, Bullish 1 FasterTrader 22h ago $GLD pop after hours Back to $500 Bullish 1 Top Discussi",
+        "FasterTrader 22h ago $GLD pop after hours Back to $500 Bullish 1 Top Discussions StocktwitsPolls Micron ($MU) reports earnings after the close"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -49,17 +49,17 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Wed, 23 Dec 2026 18:53:54 GMT",
-        "Age": "690",
+        "Date": "Wed, 23 Dec 2026 19:50:08 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now USAR ANT ",
-        "X $157.56 $7.21 (4.79%) Regular Hours 1 1 8 , 0 1 1 84 Extremely Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart P",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now USAR NUAI",
+        "X $155.94 $5.59 (3.72%) Regular Hours 1 1 8 , 0 2 4 84 Extremely Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart P",
         "xtremely Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,011",
+        " Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,024",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earn",
-        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $157.56 $7.21 (4.79%) Regular Hours 1 1 8 , 0 1 1 84 Extremely Bullish Sentimen",
+        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $155.94 $5.59 (3.72%) Regular Hours 1 1 8 , 0 2 4 84 Extremely Bullish Sentimen",
         "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite "
       ],
       "sentiment": null,
@@ -70,33 +70,32 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Wed, 23 Dec 2026 18:53:54 GMT",
-        "Age": "411",
+        "Date": "Wed, 23 Dec 2026 19:50:08 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "p $139.14 $4.21 (3.12%) Regular Hours 7 0 5 , 7 4 7 65 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
-        "7 4 7 65 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 705,747",
-        "ips\nSpaceX wants $250B of Nvidia chips\n\nAnd you mofo’s bearish Bullish 7 5 71 RiskyChick97 Yesterday $NVDA Elections have consequences! Just w",
-        "eX wants $250B of Nvidia chips\n\nAnd you mofo’s bearish Bullish 7 5 71 RiskyChick97 Yesterday $NVDA Elections have consequences! Just wait and ",
-        "most disappointing and useless body of people. Period! Bullish 8 2 47 Raging_bull2121 17h ago $NVDA breaking news*** nvda chips found in covid",
-        "nity’ Stocktwits Asharf 10h ago $NVDA $175 by tomorrow Bullish 6 1 21 Lifetime Steve_TheBull_Rogers 7h ago $NVDA yes shorts keep betting again",
-        " printing company in the stock market \n \nThis is huge! Bullish 1 1 25 PikaPump 6h ago $NVDA might add a couple millions shares today. Feeling ",
-        "eze2014 10h ago $NVDA U.S. government announce buy-in? Bullish 3 3 10 Edge howardlindzon 4h ago $NVDA Cardwizard 14h ago $NVDA I know this is ",
-        " no weatherman, but Jensen said to expect a few inches Bullish 3 12 Related Symbols AMD Advanced Micro Devices Inc MU Micron Technology Inc IN",
-        " going we can follow reality \n\n￼ Let’s go Brad 🇺🇸🇺🇸🇺🇸￼ Bullish 2 6 tradingez82 6h ago $NVDA Bullish 1 12 BigCheeze2014 13h ago $NVDA I believe",
-        "s go Brad 🇺🇸🇺🇸🇺🇸￼ Bullish 2 6 tradingez82 6h ago $NVDA Bullish 1 12 BigCheeze2014 13h ago $NVDA I believe Jensen and Trump are going to announ",
-        "oard position that is going to annihilate the shorts.🤞 Bullish 1 1 16 Mr_Wunderful 49m ago $NVDA when you know nothing you’ll say stuff like t",
-        "DA when you know nothing you’ll say stuff like this. . Bullish Traidn 1h ago $NVDA Looks like former Nvidia gamblers are moving to Anthropic. ",
-        "s like former Nvidia gamblers are moving to Anthropic. Bearish 2 1 4 LittleJohn213 1h ago $NVDA Brad Gerstner just said on CNBC that his fund ",
-        " CNBC that his fund bought back full position in NVDA. Bullish 1 7 theta4life 6h ago $NVDA this will be above 150 before earnings Bullish 12 M",
-        "fe 6h ago $NVDA this will be above 150 before earnings Bullish 12 Martian_Paradisee 47m ago $NVDA $158+ target is still on the table. Bullish ",
-        "isee 47m ago $NVDA $158+ target is still on the table. Bullish 2 5 IceCreamMan 1h ago $NVDA BREAKING NEWS:  Brad Gerstner back long NVDA !!!! ",
-        "Gerstner back long NVDA !!!! Mid to large size on NVDA Bullish 8 Top Discussions StocktwitsPolls Micron ($MU) reports earnings after the close",
-        "ack_Danielss 6h ago $NVDA So let me get this straight\n\nAnthropic wants $17B of Nvidia chips\nSpaceX wants $250B of Nvidia chips\n\nAnd you mofo’s b",
-        "et this straight\n\nAnthropic wants $17B of Nvidia chips\nSpaceX wants $250B of Nvidia chips\n\nAnd you mofo’s bearish Bullish 7 5 71 RiskyChick97",
-        " $NVDA Looks like former Nvidia gamblers are moving to Anthropic. Bearish 2 1 4 LittleJohn213 1h ago $NVDA Brad Gerstner just said on CNBC that "
+        "p $139.14 $4.21 (3.12%) Regular Hours 7 0 5 , 7 6 7 66 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
+        "7 6 7 66 Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
+        " Bullish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 705,767",
+        "ips\nSpaceX wants $250B of Nvidia chips\n\nAnd you mofo’s bearish Bullish 7 5 77 RiskyChick97 Yesterday $NVDA Elections have consequences! Just w",
+        "eX wants $250B of Nvidia chips\n\nAnd you mofo’s bearish Bullish 7 5 77 RiskyChick97 Yesterday $NVDA Elections have consequences! Just wait and ",
+        "most disappointing and useless body of people. Period! Bullish 8 2 47 Raging_bull2121 18h ago $NVDA breaking news*** nvda chips found in covid",
+        "levision-YouTube Asharf 11h ago $NVDA $175 by tomorrow Bullish 6 1 21 Lifetime Steve_TheBull_Rogers 8h ago $NVDA yes shorts keep betting again",
+        " printing company in the stock market \n \nThis is huge! Bullish 1 1 25 PikaPump 7h ago $NVDA might add a couple millions shares today. Feeling ",
+        "eze2014 11h ago $NVDA U.S. government announce buy-in? Bullish 3 3 10 CaptainCover 9h ago $NVDA i’m no weatherman, but Jensen said to expect a",
+        " no weatherman, but Jensen said to expect a few inches Bullish 3 13 Related Symbols AMD Advanced Micro Devices Inc MU Micron Technology Inc IN",
+        "oard position that is going to annihilate the shorts.🤞 Bullish 1 1 17 Privacy4All 13m ago $NVDA can we see 150 by Christmas 🎄 Bullish 8 Edge h",
+        "rivacy4All 13m ago $NVDA can we see 150 by Christmas 🎄 Bullish 8 Edge howardlindzon 5h ago $NVDA Cardwizard 15h ago $NVDA I know this is off t",
+        "nantonioacre 22m ago $NVDA would love to see 140 close Bullish 2 5 PetrusMagnum 1h ago $NVDA I love, Brad Gerstner, and I think he should run ",
+        " going we can follow reality \n\n￼ Let’s go Brad 🇺🇸🇺🇸🇺🇸￼ Bullish 2 6 tradingez82 7h ago $NVDA Bullish 1 12 Zay100 1h ago $NVDA 140 is inevitable",
+        "s go Brad 🇺🇸🇺🇸🇺🇸￼ Bullish 2 6 tradingez82 7h ago $NVDA Bullish 1 12 Zay100 1h ago $NVDA 140 is inevitable Bullish 8 Mr_Wunderful 1h ago $NVDA ",
+        "VDA Bullish 1 12 Zay100 1h ago $NVDA 140 is inevitable Bullish 8 Mr_Wunderful 1h ago $NVDA when you know nothing you’ll say stuff like this. .",
+        "DA when you know nothing you’ll say stuff like this. . Bullish Traidn 2h ago $NVDA Looks like former Nvidia gamblers are moving to Anthropic. ",
+        "s like former Nvidia gamblers are moving to Anthropic. Bearish 2 1 4 Top Discussions StocktwitsPolls Micron ($MU) reports earnings after the c",
+        "ack_Danielss 7h ago $NVDA So let me get this straight\n\nAnthropic wants $17B of Nvidia chips\nSpaceX wants $250B of Nvidia chips\n\nAnd you mofo’s b",
+        "et this straight\n\nAnthropic wants $17B of Nvidia chips\nSpaceX wants $250B of Nvidia chips\n\nAnd you mofo’s bearish Bullish 7 5 77 RiskyChick97",
+        " $NVDA Looks like former Nvidia gamblers are moving to Anthropic. Bearish 2 1 4 Top Discussions StocktwitsPolls Micron ($MU) reports earnings af"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -106,23 +105,23 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Wed, 23 Dec 2026 18:53:55 GMT",
+        "Date": "Wed, 23 Dec 2026 19:50:09 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 5211.00热度 +2.95% 加自选 2 Anthropic A",
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 5211.00热度 +2.95% 加自选 2 Anthropic ANT 4911.00热度 +10.29% 加自选 3 SpaceX SPCX 1",
-        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 5211.00热度 +2.95% 加自选 2 Anthropic ANT 4911.00热度 +10.29% 加自选 3 SpaceX SPCX 1689.00热度 +4.53%",
-        "榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 5211.00热度 +2.95% 加自选 2 Anthropic ANT 4911.00热度 +10.29% 加自选 3 SpaceX SPCX 1689.00热度 +4.53% 加自选 4 中际旭创 SZ300308 11",
-        "1 英伟达 NVDA 5211.00热度 +2.95% 加自选 2 Anthropic ANT 4911.00热度 +10.29% 加自选 3 SpaceX SPCX 1689.00热度 +4.53% 加自选 4 中际旭创 SZ300308 1197.00热度 -6.38%",
-        "0热度 +2.95% 加自选 2 Anthropic ANT 4911.00热度 +10.29% 加自选 3 SpaceX SPCX 1689.00热度 +4.53% 加自选 4 中际旭创 SZ300308 1197.00热度 -6.38% 加自选 5 美光科技 MU 1115.0",
-        "thropic ANT 4911.00热度 +10.29% 加自选 3 SpaceX SPCX 1689.00热度 +4.53% 加自选 4 中际旭创 SZ300308 1197.00热度 -6.38% 加自选 5 美光科技 MU 1115.00热度 -0.68% 加自选 ",
-        "paceX SPCX 1689.00热度 +4.53% 加自选 4 中际旭创 SZ300308 1197.00热度 -6.38% 加自选 5 美光科技 MU 1115.00热度 -0.68% 加自选 6 九阳股份 SZ002242 786.00热度 +10.01% 加自选 ",
-        " 4 中际旭创 SZ300308 1197.00热度 -6.38% 加自选 5 美光科技 MU 1115.00热度 -0.68% 加自选 6 九阳股份 SZ002242 786.00热度 +10.01% 加自选 7 宁德时代 SZ300750 718.00热度 +0.94%",
-        "选 5 美光科技 MU 1115.00热度 -0.68% 加自选 6 九阳股份 SZ002242 786.00热度 +10.01% 加自选 7 宁德时代 SZ300750 718.00热度 +0.94% 加自选 8 MINIMAX-W 00100 628.00热度 +6.3",
-        "股份 SZ002242 786.00热度 +10.01% 加自选 7 宁德时代 SZ300750 718.00热度 +0.94% 加自选 8 MINIMAX-W 00100 628.00热度 +6.35% 加自选 打开雪球APP",
-        "代 SZ300750 718.00热度 +0.94% 加自选 8 MINIMAX-W 00100 628.00热度 +6.35% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3377.00热度 +3.11% 加自选 2 Anthropic A",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3377.00热度 +3.11% 加自选 2 Anthropic ANT 3189.00热度 +10.34% 加自选 3 SpaceX SPCX 1",
+        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3377.00热度 +3.11% 加自选 2 Anthropic ANT 3189.00热度 +10.34% 加自选 3 SpaceX SPCX 1163.00热度 +3.66%",
+        "榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3377.00热度 +3.11% 加自选 2 Anthropic ANT 3189.00热度 +10.34% 加自选 3 SpaceX SPCX 1163.00热度 +3.66% 加自选 4 美光科技 MU 893.00热度",
+        "1 英伟达 NVDA 3377.00热度 +3.11% 加自选 2 Anthropic ANT 3189.00热度 +10.34% 加自选 3 SpaceX SPCX 1163.00热度 +3.66% 加自选 4 美光科技 MU 893.00热度 -0.64% 加自选 5 ",
+        "0热度 +3.11% 加自选 2 Anthropic ANT 3189.00热度 +10.34% 加自选 3 SpaceX SPCX 1163.00热度 +3.66% 加自选 4 美光科技 MU 893.00热度 -0.64% 加自选 5 中际旭创 SZ300308 809.00热",
+        "thropic ANT 3189.00热度 +10.34% 加自选 3 SpaceX SPCX 1163.00热度 +3.66% 加自选 4 美光科技 MU 893.00热度 -0.64% 加自选 5 中际旭创 SZ300308 809.00热度 -6.38% 加自选 6 ",
+        "加自选 3 SpaceX SPCX 1163.00热度 +3.66% 加自选 4 美光科技 MU 893.00热度 -0.64% 加自选 5 中际旭创 SZ300308 809.00热度 -6.38% 加自选 6 九阳股份 SZ002242 531.00热度 +10.01%",
+        "自选 4 美光科技 MU 893.00热度 -0.64% 加自选 5 中际旭创 SZ300308 809.00热度 -6.38% 加自选 6 九阳股份 SZ002242 531.00热度 +10.01% 加自选 7 宁德时代 SZ300750 464.00热度 +0.94%",
+        "际旭创 SZ300308 809.00热度 -6.38% 加自选 6 九阳股份 SZ002242 531.00热度 +10.01% 加自选 7 宁德时代 SZ300750 464.00热度 +0.94% 加自选 8 特斯拉 TSLA 411.00热度 +0.28% 加自选 ",
+        "股份 SZ002242 531.00热度 +10.01% 加自选 7 宁德时代 SZ300750 464.00热度 +0.94% 加自选 8 特斯拉 TSLA 411.00热度 +0.28% 加自选 打开雪球APP",
+        "选 7 宁德时代 SZ300750 464.00热度 +0.94% 加自选 8 特斯拉 TSLA 411.00热度 +0.28% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
