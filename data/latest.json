@@ -1,18 +1,18 @@
 {
-  "retrieved_at": "2026-12-27T16:40:00.546663+00:00",
+  "retrieved_at": "2026-12-27T17:36:10.058032+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Sun, 27 Dec 2026 16:40:00 GMT",
+        "Date": "Sun, 27 Dec 2026 17:36:10 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        " 0 1 2 49 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,012 i",
-        "9 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,012 investors",
+        " 0 1 5 49 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,015 i",
+        "9 Neutral Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,015 investors",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Home Trending News Earning",
         "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $157.90 $4.14 (2.71%) Regular Hours · Closed $157.05 $0.85 (0.54%) After Hours ",
         "oup · Delayed quote See contracts and specs Info About Anthropic PBC - Ordinary Shares - Class A Sector Technology Services Industry Packaged So",
@@ -27,7 +27,7 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Sun, 27 Dec 2026 16:40:00 GMT",
+        "Date": "Sun, 27 Dec 2026 17:36:10 GMT",
         "Age": null,
         "Last-Modified": null
       },
@@ -51,15 +51,15 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Sun, 27 Dec 2026 16:40:00 GMT",
+        "Date": "Sun, 27 Dec 2026 17:36:10 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now HBAR PEP ",
-        "sed $155.15 $0.17 (0.11%) After Hours 1 1 8 , 3 3 3 76 Extremely Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart P",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now DOGE CVX ",
+        "sed $155.15 $0.17 (0.11%) After Hours 1 1 8 , 3 3 7 76 Extremely Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart P",
         "xtremely Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,333",
+        " Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,337",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earn",
         "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $154.98 $0.24 (0.15%) Regular Hours · Closed $155.15 $0.17 (0.11%) After Hours ",
         "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite "
@@ -72,33 +72,33 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Sun, 27 Dec 2026 16:40:00 GMT",
-        "Age": "359",
+        "Date": "Sun, 27 Dec 2026 17:36:10 GMT",
+        "Age": "152",
         "Last-Modified": null
       },
       "evidence": [
-        "sed $141.83 $0.96 (0.68%) After Hours 7 0 6 , 1 8 2 44 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
-        "1 8 2 44 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,182",
-        " Join for free kittywithmonies 10h ago $NVDA $170 open Bullish 1 25 Bullish_in_general 7h ago $NVDA $300 by Dec 2027 Bullish 2 20 WorldwideWes",
-        " 1 25 Bullish_in_general 7h ago $NVDA $300 by Dec 2027 Bullish 2 20 WorldwideWesley 2h ago I bought $NVDA at $125-130. When it dropped to $117",
-        " 😂\n\nI'm looking for a great deal, not a pertect entry. Bullish 4 12 riaz1 14h ago $NVDA 4 good and new news over the holidays. \n1.Spacex buyin",
-        " 4% gap up opening on Monday opening between $147 to . Bullish 1 25 mdouvier 2h ago $NVDA too cheap to ignore Bullish 1 13 Latest NVDA News Hu",
-        "Bullish 1 25 mdouvier 2h ago $NVDA too cheap to ignore Bullish 1 13 Latest NVDA News Hugging Face CEO Says Anthropic’s AI Guardrails Could Mak",
-        "ntier model is gonna pump this to $200 per share quick Bullish 12 Sonnab10 2h ago $NVDA is poised to top $150 on Monday! 15 Manhattan100 13h a",
-        "  We should go up this week if things stay calm. GL \n. Bullish 1 9 Stockmon 54m ago $NVDA $101.98 on Webull Exchange Weekend trading \n. Bullis",
-        "go $NVDA $101.98 on Webull Exchange Weekend trading \n. Bullish 3 2 2 Stilzittenenbijkopen 2h ago $NVDA Bullish 10 H2000H 41m ago $NVDA $150 th",
-        "ing \n. Bullish 3 2 2 Stilzittenenbijkopen 2h ago $NVDA Bullish 10 H2000H 41m ago $NVDA $150 this week with SANTA RALLY very likely. Green is =",
-        "is week with SANTA RALLY very likely. Green is = $$$$$ Bullish 1 8 Related Symbols AMD Advanced Micro Devices Inc MU Micron Technology Inc INT",
-        "d 22h ago $NVDA This stock is gonna torch shorts IMHO. Bullish 1 25 TEMillennial 3h ago $NVDA 20% day Monday!!!! Bullish 2 1 5 Torjaner 1h ago",
-        "lish 1 25 TEMillennial 3h ago $NVDA 20% day Monday!!!! Bullish 2 1 5 Torjaner 1h ago $NVDA Makes total sense. If they start renting out their ",
-        "systems, they can also use them to train their own AI. Bullish 7 IAdmitIKnowNothing 3h ago $NVDA Blah blah blah!\n\nLoser!\n\nNVDA to $300 in 2027",
-        "o $NVDA Blah blah blah!\n\nLoser!\n\nNVDA to $300 in 2027! Bullish Shortyyyy 4h ago $NVDA its time for china to invade taiwan\n\nThe only outcome fo",
-        "that are anti everything exept US\n\nTASTE THE REAL PAIN Bearish 1 6 StockMaster617 18m ago $NVDA 👀 Bullish 1 5 StockMaster617 9h ago $NVDA Plea",
-        "E REAL PAIN Bearish 1 6 StockMaster617 18m ago $NVDA 👀 Bullish 1 5 StockMaster617 9h ago $NVDA Please $160++ Monday $175++ by Friday 👀 Bullish",
-        "7 9h ago $NVDA Please $160++ Monday $175++ by Friday 👀 Bullish 1 11 dbost424 19m ago $NVDA Trump will sign the chip act but not until the mark",
-        "ing in the act and use precous metals as an even swap. Bullish 2 2 ImaBadTrader 20h ago $NVDA Nvidia is officially becoming a frontier lab. Go",
-        "re Bullish 1 13 Latest NVDA News Hugging Face CEO Says Anthropic’s AI Guardrails Could Make The World Less Safe — ‘AI Virtue Signaling’ Stocktwi"
+        "sed $141.83 $0.96 (0.68%) After Hours 7 0 6 , 1 8 7 44 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
+        "1 8 7 44 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
+        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,187",
+        " 😂\n\nI'm looking for a great deal, not a pertect entry. Bullish 5 13 kittywithmonies 11h ago $NVDA $170 open Bullish 1 25 Bullish_in_general 8h",
+        ". Bullish 5 13 kittywithmonies 11h ago $NVDA $170 open Bullish 1 25 Bullish_in_general 8h ago $NVDA $300 by Dec 2027 Bullish 2 20 mdouvier 3h ",
+        " 1 25 Bullish_in_general 8h ago $NVDA $300 by Dec 2027 Bullish 2 20 mdouvier 3h ago $NVDA too cheap to ignore Bullish 1 14 riaz1 15h ago $NVDA",
+        "Bullish 2 20 mdouvier 3h ago $NVDA too cheap to ignore Bullish 1 14 riaz1 15h ago $NVDA 4 good and new news over the holidays. \n1.Spacex buyin",
+        " 4% gap up opening on Monday opening between $147 to . Bullish 1 25 Latest NVDA News Hugging Face CEO Says Anthropic’s AI Guardrails Could Mak",
+        "ntier model is gonna pump this to $200 per share quick Bullish 12 Sonnab10 3h ago $NVDA is poised to top $150 on Monday! 15 dbost424 1h ago $N",
+        "ing in the act and use precous metals as an even swap. Bullish 2 1 5 Dannyred 1h ago $NVDA Bullish 1 7 Manhattan100 14h ago $NVDA Cuba would b",
+        "s as an even swap. Bullish 2 1 5 Dannyred 1h ago $NVDA Bullish 1 7 Manhattan100 14h ago $NVDA Cuba would be a great place for Data Centers 2 1",
+        "  We should go up this week if things stay calm. GL \n. Bullish 1 9 Stilzittenenbijkopen 3h ago $NVDA Bullish 10 Related Symbols AMD Advanced M",
+        "m. GL \n. Bullish 1 9 Stilzittenenbijkopen 3h ago $NVDA Bullish 10 Related Symbols AMD Advanced Micro Devices Inc MU Micron Technology Inc INTC",
+        "is week with SANTA RALLY very likely. Green is = $$$$$ Bullish 1 8 fire67bird 23h ago $NVDA This stock is gonna torch shorts IMHO. Bullish 1 2",
+        "d 23h ago $NVDA This stock is gonna torch shorts IMHO. Bullish 1 25 Stockmon 1h ago $NVDA $101.98 on Webull Exchange Weekend trading \n. Bullis",
+        "go $NVDA $101.98 on Webull Exchange Weekend trading \n. Bullish 3 2 1 justbuyit98 58m ago $NVDA have yall seen the media suddenly flip bullish ",
+        "8 58m ago $NVDA have yall seen the media suddenly flip bullish on nvda….this is hilarious🤣🤣🤣 they destroyed record amount of calls and now hav",
+        "heirs 2 6 TEMillennial 4h ago $NVDA 20% day Monday!!!! Bullish 2 1 5 Smegma_Producer 3m ago $NVDA 174 in germany right now Bullish 3 2 danglin",
+        " Smegma_Producer 3m ago $NVDA 174 in germany right now Bullish 3 2 danglino 1h ago $NVDA buybacks begin 2027 Bullish 1 5 StockMaster617 1h ago",
+        " Bullish 3 2 danglino 1h ago $NVDA buybacks begin 2027 Bullish 1 5 StockMaster617 1h ago $NVDA 👀 Bullish 1 6 Top Discussions StocktwitsPolls M",
+        "s begin 2027 Bullish 1 5 StockMaster617 1h ago $NVDA 👀 Bullish 1 6 Top Discussions StocktwitsPolls Micron ($MU) reports earnings after the clo",
+        " . Bullish 1 25 Latest NVDA News Hugging Face CEO Says Anthropic’s AI Guardrails Could Make The World Less Safe — ‘AI Virtue Signaling’ Stocktwi"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -108,20 +108,20 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Sun, 27 Dec 2026 16:40:02 GMT",
+        "Date": "Sun, 27 Dec 2026 17:36:11 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 深信服 SZ300454 1914.00热度 +4.96% 加自选 2 电科网安 SZ",
-        "票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 深信服 SZ300454 1914.00热度 +4.96% 加自选 2 电科网安 SZ002268 1405.00热度 +5.16% 加自选 3 中际旭创 SZ300308 1137.00热度 -4.20",
-        "服 SZ300454 1914.00热度 +4.96% 加自选 2 电科网安 SZ002268 1405.00热度 +5.16% 加自选 3 中际旭创 SZ300308 1137.00热度 -4.20% 加自选 4 东山精密 SZ002384 1130.00热度 -4.90",
-        "安 SZ002268 1405.00热度 +5.16% 加自选 3 中际旭创 SZ300308 1137.00热度 -4.20% 加自选 4 东山精密 SZ002384 1130.00热度 -4.90% 加自选 5 比亚迪 SZ002594 994.00热度 +0.62% ",
-        "创 SZ300308 1137.00热度 -4.20% 加自选 4 东山精密 SZ002384 1130.00热度 -4.90% 加自选 5 比亚迪 SZ002594 994.00热度 +0.62% 加自选 6 ST晨鸣 SZ000488 958.00热度 -9.80% 加",
-        "山精密 SZ002384 1130.00热度 -4.90% 加自选 5 比亚迪 SZ002594 994.00热度 +0.62% 加自选 6 ST晨鸣 SZ000488 958.00热度 -9.80% 加自选 7 宇信科技 SZ300674 821.00热度 -3.74% ",
-        "比亚迪 SZ002594 994.00热度 +0.62% 加自选 6 ST晨鸣 SZ000488 958.00热度 -9.80% 加自选 7 宇信科技 SZ300674 821.00热度 -3.74% 加自选 8 天融信 SZ002212 820.00热度 +10.00% ",
-        "T晨鸣 SZ000488 958.00热度 -9.80% 加自选 7 宇信科技 SZ300674 821.00热度 -3.74% 加自选 8 天融信 SZ002212 820.00热度 +10.00% 加自选 打开雪球APP",
-        "宇信科技 SZ300674 821.00热度 -3.74% 加自选 8 天融信 SZ002212 820.00热度 +10.00% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 深信服 SZ300454 955.00热度 +4.96% 加自选 2 1 中际旭创 S",
+        "股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 深信服 SZ300454 955.00热度 +4.96% 加自选 2 1 中际旭创 SZ300308 732.00热度 -4.20% 加自选 3 1 电科网安 SZ002268 710.00热度 +5.",
+        "服 SZ300454 955.00热度 +4.96% 加自选 2 1 中际旭创 SZ300308 732.00热度 -4.20% 加自选 3 1 电科网安 SZ002268 710.00热度 +5.16% 加自选 4 东山精密 SZ002384 569.00热度 -4.90",
+        "创 SZ300308 732.00热度 -4.20% 加自选 3 1 电科网安 SZ002268 710.00热度 +5.16% 加自选 4 东山精密 SZ002384 569.00热度 -4.90% 加自选 5 比亚迪 SZ002594 544.00热度 +0.62% 加",
+        "科网安 SZ002268 710.00热度 +5.16% 加自选 4 东山精密 SZ002384 569.00热度 -4.90% 加自选 5 比亚迪 SZ002594 544.00热度 +0.62% 加自选 6 天融信 SZ002212 455.00热度 +10.00% 加",
+        "东山精密 SZ002384 569.00热度 -4.90% 加自选 5 比亚迪 SZ002594 544.00热度 +0.62% 加自选 6 天融信 SZ002212 455.00热度 +10.00% 加自选 7 1 宇信科技 SZ300674 433.00热度 -3.74",
+        " 比亚迪 SZ002594 544.00热度 +0.62% 加自选 6 天融信 SZ002212 455.00热度 +10.00% 加自选 7 1 宇信科技 SZ300674 433.00热度 -3.74% 加自选 8 1 MINIMAX-W 00100 428.00热度 ",
+        " SZ002212 455.00热度 +10.00% 加自选 7 1 宇信科技 SZ300674 433.00热度 -3.74% 加自选 8 1 MINIMAX-W 00100 428.00热度 +7.39% 加自选 打开雪球APP",
+        "SZ300674 433.00热度 -3.74% 加自选 8 1 MINIMAX-W 00100 428.00热度 +7.39% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
