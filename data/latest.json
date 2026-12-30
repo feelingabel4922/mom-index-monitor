@@ -1,110 +1,48 @@
 {
-  "retrieved_at": "2026-12-30T21:44:01.431022+00:00",
+  "retrieved_at": "2026-12-30T22:43:43.014606+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
-      "status": "page_fetched",
-      "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
-      "http_headers": {
-        "Date": "Wed, 30 Dec 2026 21:44:01 GMT",
-        "Age": "348",
-        "Last-Modified": null
-      },
-      "evidence": [
-        "losed $153.37 $0.12 (0.08%) After Hours 5 6 , 6 9 9 18 Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
-        "Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,699 i",
-        "y Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,699 investors",
-        "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Home Trending News Earning",
-        "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $153.49 $3.03 (2.02%) Regular Hours · Closed $153.37 $0.12 (0.08%) After Hours ",
-        "oup · Delayed quote See contracts and specs Info About Anthropic PBC - Ordinary Shares - Class A Sector Technology Services Industry Packaged So",
-        " Sector Technology Services Industry Packaged Software Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
-        "collaboration with academia, industry, and government. Anthropic offers AI models under the Claude brand, tailored for use cases such as complex"
-      ],
-      "sentiment": null,
-      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
     },
     "GLD": {
       "url": "https://stocktwits.com/symbol/GLD",
-      "status": "page_fetched",
-      "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
-      "http_headers": {
-        "Date": "Wed, 30 Dec 2026 21:44:01 GMT",
-        "Age": "7",
-        "Last-Modified": null
-      },
-      "evidence": [
-        "sed $322.23 $0.1399 (0.04%) After Hours 9 7 , 9 3 3 40 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Po",
-        " 9 3 3 40 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,933 investors",
-        "0 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,933 investors are wat",
-        "mer on WS, need to remind him to switch the program to bullish before he leaves today. Or he may forget after tomorrows party. Just saying 😎 2",
-        "r of the year with 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 RealTradeMaster 3h ago $GLD $XAUUSD A broken floor ",
-        "ith 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 RealTradeMaster 3h ago $GLD $XAUUSD A broken floor in gold has been a weak r"
-      ],
-      "sentiment": null,
-      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
     },
     "SPCX": {
       "url": "https://stocktwits.com/symbol/SPCX",
-      "status": "page_fetched",
-      "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
-      "http_headers": {
-        "Date": "Wed, 30 Dec 2026 21:44:01 GMT",
-        "Age": "287",
-        "Last-Modified": null
-      },
-      "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now PLTR SNAP",
-        "sed $151.00 $0.08 (0.05%) After Hours 1 1 8 , 7 9 4 55 Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart P",
-        "7 9 4 55 Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,794",
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earn",
-        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $150.92 $3.50 (2.27%) Regular Hours · Closed $151.00 $0.08 (0.05%) After Hours ",
-        "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite "
-      ],
-      "sentiment": null,
-      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
     },
     "NVDA": {
       "url": "https://stocktwits.com/symbol/NVDA",
-      "status": "page_fetched",
-      "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
-      "http_headers": {
-        "Date": "Wed, 30 Dec 2026 21:44:01 GMT",
-        "Age": "51",
-        "Last-Modified": null
-      },
-      "evidence": [
-        "sed $136.67 $0.32 (0.23%) After Hours 7 0 6 , 7 5 3 26 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
-        "7 5 3 26 Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,753",
-        "his will tag 135 today.\n\nAlso a close above $136.04 is bullish into tomorrow 2 1 TheRealiSwag 1h ago $NVDA trend reversal here into the close ",
-        "ome of its own biggest customers, including OpenAI and Anthropic.\n\nEveryone else has to buy the key ingredient. Nvidia already owns it.\n\nThe nex"
-      ],
-      "sentiment": null,
-      "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
     },
     "xueqiu": {
       "url": "https://ai.xueqiu.com/hot/stock",
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Wed, 30 Dec 2026 21:44:02 GMT",
+        "Date": "Wed, 30 Dec 2026 22:43:44 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 2615.00热度 -2.46% 加自选 2 Anthropic A",
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 2615.00热度 -2.46% 加自选 2 Anthropic ANT 1870.00热度 +2.02% 加自选 3 SpaceX SPCX 93",
-        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 2615.00热度 -2.46% 加自选 2 Anthropic ANT 1870.00热度 +2.02% 加自选 3 SpaceX SPCX 937.00热度 -2.27% 加",
-        "榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 2615.00热度 -2.46% 加自选 2 Anthropic ANT 1870.00热度 +2.02% 加自选 3 SpaceX SPCX 937.00热度 -2.27% 加自选 4 美光科技 MU 715.00热度 -",
-        "1 英伟达 NVDA 2615.00热度 -2.46% 加自选 2 Anthropic ANT 1870.00热度 +2.02% 加自选 3 SpaceX SPCX 937.00热度 -2.27% 加自选 4 美光科技 MU 715.00热度 -1.98% 加自选 5 Pa",
-        "00热度 -2.46% 加自选 2 Anthropic ANT 1870.00热度 +2.02% 加自选 3 SpaceX SPCX 937.00热度 -2.27% 加自选 4 美光科技 MU 715.00热度 -1.98% 加自选 5 Palo Alto网络 PANW 689.0",
-        "Anthropic ANT 1870.00热度 +2.02% 加自选 3 SpaceX SPCX 937.00热度 -2.27% 加自选 4 美光科技 MU 715.00热度 -1.98% 加自选 5 Palo Alto网络 PANW 689.00热度 +3.00% 加自选",
-        " 加自选 3 SpaceX SPCX 937.00热度 -2.27% 加自选 4 美光科技 MU 715.00热度 -1.98% 加自选 5 Palo Alto网络 PANW 689.00热度 +3.00% 加自选 6 Moderna MRNA 626.00热度 +3.54",
-        "4 美光科技 MU 715.00热度 -1.98% 加自选 5 Palo Alto网络 PANW 689.00热度 +3.00% 加自选 6 Moderna MRNA 626.00热度 +3.54% 加自选 7 特斯拉 TSLA 571.00热度 +0.86% 加自选 8 ",
-        "o Alto网络 PANW 689.00热度 +3.00% 加自选 6 Moderna MRNA 626.00热度 +3.54% 加自选 7 特斯拉 TSLA 571.00热度 +0.86% 加自选 8 中际旭创 SZ300308 485.00热度 -3.68% 加自选 打",
-        "自选 6 Moderna MRNA 626.00热度 +3.54% 加自选 7 特斯拉 TSLA 571.00热度 +0.86% 加自选 8 中际旭创 SZ300308 485.00热度 -3.68% 加自选 打开雪球APP",
-        "选 7 特斯拉 TSLA 571.00热度 +0.86% 加自选 8 中际旭创 SZ300308 485.00热度 -3.68% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3593.00热度 -2.46% 加自选 2 Anthropic A",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3593.00热度 -2.46% 加自选 2 Anthropic ANT 2740.00热度 +2.02% 加自选 3 SpaceX SPCX 11",
+        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3593.00热度 -2.46% 加自选 2 Anthropic ANT 2740.00热度 +2.02% 加自选 3 SpaceX SPCX 1160.00热度 -2.27% ",
+        "榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 3593.00热度 -2.46% 加自选 2 Anthropic ANT 2740.00热度 +2.02% 加自选 3 SpaceX SPCX 1160.00热度 -2.27% 加自选 4 Palo Alto网络 PANW ",
+        "1 英伟达 NVDA 3593.00热度 -2.46% 加自选 2 Anthropic ANT 2740.00热度 +2.02% 加自选 3 SpaceX SPCX 1160.00热度 -2.27% 加自选 4 Palo Alto网络 PANW 1105.00热度 +3.0",
+        "00热度 -2.46% 加自选 2 Anthropic ANT 2740.00热度 +2.02% 加自选 3 SpaceX SPCX 1160.00热度 -2.27% 加自选 4 Palo Alto网络 PANW 1105.00热度 +3.00% 加自选 5 Moderna MRN",
+        "nthropic ANT 2740.00热度 +2.02% 加自选 3 SpaceX SPCX 1160.00热度 -2.27% 加自选 4 Palo Alto网络 PANW 1105.00热度 +3.00% 加自选 5 Moderna MRNA 998.00热度 +3.5",
+        "eX SPCX 1160.00热度 -2.27% 加自选 4 Palo Alto网络 PANW 1105.00热度 +3.00% 加自选 5 Moderna MRNA 998.00热度 +3.54% 加自选 6 美光科技 MU 908.00热度 -1.98% 加自选 7 中",
+        " Alto网络 PANW 1105.00热度 +3.00% 加自选 5 Moderna MRNA 998.00热度 +3.54% 加自选 6 美光科技 MU 908.00热度 -1.98% 加自选 7 中际旭创 SZ300308 810.00热度 -3.68% 加自选 8 ",
+        "加自选 5 Moderna MRNA 998.00热度 +3.54% 加自选 6 美光科技 MU 908.00热度 -1.98% 加自选 7 中际旭创 SZ300308 810.00热度 -3.68% 加自选 8 1 智谱 02513 795.00热度 -11.96% 加自",
+        "自选 6 美光科技 MU 908.00热度 -1.98% 加自选 7 中际旭创 SZ300308 810.00热度 -3.68% 加自选 8 1 智谱 02513 795.00热度 -11.96% 加自选 打开雪球APP",
+        "7 中际旭创 SZ300308 810.00热度 -3.68% 加自选 8 1 智谱 02513 795.00热度 -11.96% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
