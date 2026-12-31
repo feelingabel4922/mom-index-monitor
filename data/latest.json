@@ -1,21 +1,21 @@
 {
-  "retrieved_at": "2026-12-31T11:47:04.004276+00:00",
+  "retrieved_at": "2026-12-31T12:56:08.753686+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 11:47:04 GMT",
-        "Age": "562",
+        "Date": "Thu, 31 Dec 2026 12:56:08 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "Closed $153.37 $0.31 (0.20%) Pre-Market 5 6 , 7 8 6 15 Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
-        "Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,786 i",
-        "y Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,786 investors",
+        "losed $153.37 $0.975 (0.64%) Pre-Market 5 6 , 7 9 4 16 Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
+        "Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,794 i",
+        "y Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,794 investors",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Home Trending News Earning",
-        "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $153.68 $3.03 (2.02%) Regular Hours · Closed $153.37 $0.31 (0.20%) Pre-Market 5",
+        "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $152.40 $3.03 (2.02%) Regular Hours · Closed $153.37 $0.975 (0.64%) Pre-Market ",
         "oup · Delayed quote See contracts and specs Info About Anthropic PBC - Ordinary Shares - Class A Sector Technology Services Industry Packaged So",
         " Sector Technology Services Industry Packaged Software Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
         "collaboration with academia, industry, and government. Anthropic offers AI models under the Claude brand, tailored for use cases such as complex"
@@ -28,14 +28,14 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 11:47:04 GMT",
-        "Age": "360",
+        "Date": "Thu, 31 Dec 2026 12:56:08 GMT",
+        "Age": "887",
         "Last-Modified": null
       },
       "evidence": [
-        "Closed $322.23 $3.73 (1.16%) Pre-Market 9 7 , 9 5 1 43 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Po",
-        " 9 5 1 43 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,951 investors",
-        "3 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,951 investors are wat",
+        "Closed $322.23 $3.23 (1.00%) Pre-Market 9 7 , 9 5 0 43 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Po",
+        " 9 5 0 43 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,950 investors",
+        "3 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,950 investors are wat",
         "mer on WS, need to remind him to switch the program to bullish before he leaves today. Or he may forget after tomorrows party. Just saying 😎 2",
         "r of the year with 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 Top Discussions BTC Bitcoin is closing 2026 just ab",
         "ith 3750 as support.   Rest of the year bullish.  2028 extremely bullish. 3 Top Discussions BTC Bitcoin is closing 2026 just above $50K. \n\nWhere does $B"
@@ -48,16 +48,16 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 11:47:04 GMT",
-        "Age": "369",
+        "Date": "Thu, 31 Dec 2026 12:56:08 GMT",
+        "Age": "883",
         "Last-Modified": null
       },
       "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now PLTR RBRK",
-        "8 4 3 50 Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,843",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now RBRK PLTR",
+        "8 4 7 51 Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
+        " Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,847",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earn",
-        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $151.21 $3.50 (2.27%) Regular Hours · Closed $151.00 $0.21 (0.14%) Pre-Market 1",
+        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $150.76 $3.50 (2.27%) Regular Hours · Closed $151.00 $0.24 (0.16%) Pre-Market 1",
         "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite "
       ],
       "sentiment": null,
@@ -68,17 +68,17 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 11:47:04 GMT",
-        "Age": "1",
+        "Date": "Thu, 31 Dec 2026 12:56:09 GMT",
+        "Age": "240",
         "Last-Modified": null
       },
       "evidence": [
-        "osed $136.67 $0.87 (0.64%) Pre-Market 7 0 6 , 8 3 0 23 Extremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
+        "osed $136.67 $1.25 (0.92%) Pre-Market 7 0 6 , 8 3 3 23 Extremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
         "xtremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,830",
-        " losers here are the ones that actually believe in the bearish story. 6 Related Symbols AMD Advanced Micro Devices Inc MU Micron Technology In",
-        "cktwits Nvidia Could Have a New Weapon Against OpenAI, Anthropic in 2027: Futurum CEO Is 'Betting on Nemotron' Benzinga Nvidia's Business Streng",
-        "sure if it is more irrational selling Nvidia or buying Anthropic. 5 x0AntiHero0x 7h ago $NVDA Do you think any of the politicians who are smeari"
+        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,833",
+        " losers here are the ones that actually believe in the bearish story. 6 Theprofittsegeant 10h ago $NVDA is trading just 82 CENTS below where i",
+        "Insider Nvidia Could Have a New Weapon Against OpenAI, Anthropic in 2027: Futurum CEO Is 'Betting on Nemotron' Benzinga Papi34 11h ago $NVDA I h",
+        "sure if it is more irrational selling Nvidia or buying Anthropic. 5 birdmanCap 35m ago $NVDA maybe one final tax selloff today but the run back "
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -88,20 +88,20 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 11:47:05 GMT",
+        "Date": "Thu, 31 Dec 2026 12:56:10 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 紫金矿业 SH601899 3718.00热度 +8.90% 加自选 2 深信服 SZ",
-        " ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 紫金矿业 SH601899 3718.00热度 +8.90% 加自选 2 深信服 SZ300454 2821.00热度 +15.66% 加自选 3 亿纬锂能 SZ300014 2328.00热度 +1.02",
-        "矿业 SH601899 3718.00热度 +8.90% 加自选 2 深信服 SZ300454 2821.00热度 +15.66% 加自选 3 亿纬锂能 SZ300014 2328.00热度 +1.02% 加自选 4 网宿科技 SZ300017 2005.00热度 +19.",
-        " SZ300454 2821.00热度 +15.66% 加自选 3 亿纬锂能 SZ300014 2328.00热度 +1.02% 加自选 4 网宿科技 SZ300017 2005.00热度 +19.99% 加自选 5 腾讯控股 00700 1824.00热度 -0.62% ",
-        "能 SZ300014 2328.00热度 +1.02% 加自选 4 网宿科技 SZ300017 2005.00热度 +19.99% 加自选 5 腾讯控股 00700 1824.00热度 -0.62% 加自选 6 中际旭创 SZ300308 1684.00热度 -0.94% ",
-        "宿科技 SZ300017 2005.00热度 +19.99% 加自选 5 腾讯控股 00700 1824.00热度 -0.62% 加自选 6 中际旭创 SZ300308 1684.00热度 -0.94% 加自选 7 MINIMAX-W 00100 1557.00热度 -3.",
-        "腾讯控股 00700 1824.00热度 -0.62% 加自选 6 中际旭创 SZ300308 1684.00热度 -0.94% 加自选 7 MINIMAX-W 00100 1557.00热度 -3.66% 加自选 8 电科网安 SZ002268 1468.00热度 +5.",
-        "SZ300308 1684.00热度 -0.94% 加自选 7 MINIMAX-W 00100 1557.00热度 -3.66% 加自选 8 电科网安 SZ002268 1468.00热度 +5.90% 加自选 打开雪球APP",
-        "AX-W 00100 1557.00热度 -3.66% 加自选 8 电科网安 SZ002268 1468.00热度 +5.90% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 紫金矿业 SH601899 3555.00热度 +8.90% 加自选 2 深信服 SZ",
+        " ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 紫金矿业 SH601899 3555.00热度 +8.90% 加自选 2 深信服 SZ300454 2531.00热度 +15.66% 加自选 3 网宿科技 SZ300017 1960.00热度 +19.9",
+        "矿业 SH601899 3555.00热度 +8.90% 加自选 2 深信服 SZ300454 2531.00热度 +15.66% 加自选 3 网宿科技 SZ300017 1960.00热度 +19.99% 加自选 4 亿纬锂能 SZ300014 1841.00热度 +1.",
+        " SZ300454 2531.00热度 +15.66% 加自选 3 网宿科技 SZ300017 1960.00热度 +19.99% 加自选 4 亿纬锂能 SZ300014 1841.00热度 +1.02% 加自选 5 腾讯控股 00700 1750.00热度 -0.62% ",
+        " SZ300017 1960.00热度 +19.99% 加自选 4 亿纬锂能 SZ300014 1841.00热度 +1.02% 加自选 5 腾讯控股 00700 1750.00热度 -0.62% 加自选 6 中际旭创 SZ300308 1673.00热度 -0.94% 加",
+        "亿纬锂能 SZ300014 1841.00热度 +1.02% 加自选 5 腾讯控股 00700 1750.00热度 -0.62% 加自选 6 中际旭创 SZ300308 1673.00热度 -0.94% 加自选 7 MINIMAX-W 00100 1465.00热度 -3.",
+        "腾讯控股 00700 1750.00热度 -0.62% 加自选 6 中际旭创 SZ300308 1673.00热度 -0.94% 加自选 7 MINIMAX-W 00100 1465.00热度 -3.66% 加自选 8 万科A SZ000002 1463.00热度 -2.9",
+        "SZ300308 1673.00热度 -0.94% 加自选 7 MINIMAX-W 00100 1465.00热度 -3.66% 加自选 8 万科A SZ000002 1463.00热度 -2.94% 加自选 打开雪球APP",
+        "MAX-W 00100 1465.00热度 -3.66% 加自选 8 万科A SZ000002 1463.00热度 -2.94% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
