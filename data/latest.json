@@ -1,21 +1,21 @@
 {
-  "retrieved_at": "2026-12-31T14:00:38.533632+00:00",
+  "retrieved_at": "2026-12-31T14:55:25.930257+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 14:00:38 GMT",
-        "Age": "163",
+        "Date": "Thu, 31 Dec 2026 14:55:26 GMT",
+        "Age": "674",
         "Last-Modified": null
       },
       "evidence": [
-        "Closed $153.37 $0.87 (0.57%) Pre-Market 5 6 , 7 9 4 15 Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
-        "Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,794 i",
-        "y Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,794 investors",
+        "pic $148.42 $4.95 (3.23%) Regular Hours 5 6 , 8 0 0 14 Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
+        "Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,800 i",
+        "y Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,800 investors",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Home Trending News Earning",
-        "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $152.50 $3.03 (2.02%) Regular Hours · Closed $153.37 $0.87 (0.57%) Pre-Market 5",
+        "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $148.42 $4.95 (3.23%) Regular Hours 5 6 , 8 0 0 14 Extremely Bearish Sentiment ",
         "oup · Delayed quote See contracts and specs Info About Anthropic PBC - Ordinary Shares - Class A Sector Technology Services Industry Packaged So",
         " Sector Technology Services Industry Packaged Software Anthropic PBC is a public benefit corporation specializing in AI safety, research, and th",
         "collaboration with academia, industry, and government. Anthropic offers AI models under the Claude brand, tailored for use cases such as complex"
@@ -28,14 +28,14 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 14:00:38 GMT",
-        "Age": "835",
+        "Date": "Thu, 31 Dec 2026 14:55:26 GMT",
+        "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "Closed $322.23 $3.82 (1.19%) Pre-Market 9 7 , 9 4 9 42 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Po",
-        " 9 4 9 42 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,949 investors",
-        "2 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,949 investors are wat",
+        "ETF $327.21 $4.98 (1.54%) Regular Hours 9 7 , 9 4 8 44 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Po",
+        " 9 4 8 44 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,948 investors",
+        "4 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,948 investors are wat",
         "mer on WS, need to remind him to switch the program to bullish before he leaves today. Or he may forget after tomorrows party. Just saying 😎 2"
       ],
       "sentiment": null,
@@ -46,16 +46,16 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 14:00:38 GMT",
-        "Age": null,
+        "Date": "Thu, 31 Dec 2026 14:55:26 GMT",
+        "Age": "431",
         "Last-Modified": null
       },
       "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now RBRK FCX ",
-        "8 5 2 52 Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,852",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now FCX RBRK ",
+        "8 5 5 53 Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
+        " Neutral Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,855",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earn",
-        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $150.35 $3.50 (2.27%) Regular Hours · Closed $151.00 $0.65 (0.43%) Pre-Market 1",
+        "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $151.16 $0.16 (0.11%) Regular Hours 1 1 8 , 8 5 5 53 Neutral Sentiment How do y",
         "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite "
       ],
       "sentiment": null,
@@ -66,14 +66,14 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 14:00:38 GMT",
-        "Age": null,
+        "Date": "Thu, 31 Dec 2026 14:55:27 GMT",
+        "Age": "291",
         "Last-Modified": null
       },
       "evidence": [
-        "osed $136.67 $1.49 (1.09%) Pre-Market 7 0 6 , 8 4 3 23 Extremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
+        "p $135.63 $1.04 (0.76%) Regular Hours 7 0 6 , 8 5 7 23 Extremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
         "xtremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,843"
+        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,857"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -83,21 +83,22 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Thu, 31 Dec 2026 14:00:39 GMT",
+        "Date": "Thu, 31 Dec 2026 14:55:28 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 紫金矿业 SH601899 3902.00热度 +8.90% 加自选 2 深信服 SZ",
-        " ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 紫金矿业 SH601899 3902.00热度 +8.90% 加自选 2 深信服 SZ300454 2596.00热度 +15.66% 加自选 3 网宿科技 SZ300017 2334.00热度 +19.9",
-        "矿业 SH601899 3902.00热度 +8.90% 加自选 2 深信服 SZ300454 2596.00热度 +15.66% 加自选 3 网宿科技 SZ300017 2334.00热度 +19.99% 加自选 4 1 英伟达 NVDA 1895.00热度 -2.46%",
-        " SZ300454 2596.00热度 +15.66% 加自选 3 网宿科技 SZ300017 2334.00热度 +19.99% 加自选 4 1 英伟达 NVDA 1895.00热度 -2.46% 加自选 5 1 中际旭创 SZ300308 1877.00热度 -0.94",
-        " +15.66% 加自选 3 网宿科技 SZ300017 2334.00热度 +19.99% 加自选 4 1 英伟达 NVDA 1895.00热度 -2.46% 加自选 5 1 中际旭创 SZ300308 1877.00热度 -0.94% 加自选 6 亿纬锂能 SZ30001",
-        "宿科技 SZ300017 2334.00热度 +19.99% 加自选 4 1 英伟达 NVDA 1895.00热度 -2.46% 加自选 5 1 中际旭创 SZ300308 1877.00热度 -0.94% 加自选 6 亿纬锂能 SZ300014 1644.00热度 +1.",
-        "英伟达 NVDA 1895.00热度 -2.46% 加自选 5 1 中际旭创 SZ300308 1877.00热度 -0.94% 加自选 6 亿纬锂能 SZ300014 1644.00热度 +1.02% 加自选 7 腾讯控股 00700 1594.00热度 -0.62% 加",
-        "创 SZ300308 1877.00热度 -0.94% 加自选 6 亿纬锂能 SZ300014 1644.00热度 +1.02% 加自选 7 腾讯控股 00700 1594.00热度 -0.62% 加自选 8 MINIMAX-W 00100 1535.00热度 -3.66%",
-        "亿纬锂能 SZ300014 1644.00热度 +1.02% 加自选 7 腾讯控股 00700 1594.00热度 -0.62% 加自选 8 MINIMAX-W 00100 1535.00热度 -3.66% 加自选 打开雪球APP",
-        "控股 00700 1594.00热度 -0.62% 加自选 8 MINIMAX-W 00100 1535.00热度 -3.66% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6496.00热度 -0.89% 加自选 2 1 Anthropic",
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6496.00热度 -0.89% 加自选 2 1 Anthropic ANT 4843.00热度 -4.18% 加自选 3 1 紫金矿业 SH601",
+        "热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6496.00热度 -0.89% 加自选 2 1 Anthropic ANT 4843.00热度 -4.18% 加自选 3 1 紫金矿业 SH601899 4377.00热度 +",
+        "热评榜 自选榜 发现热门股票 1小时 1 英伟达 NVDA 6496.00热度 -0.89% 加自选 2 1 Anthropic ANT 4843.00热度 -4.18% 加自选 3 1 紫金矿业 SH601899 4377.00热度 +8.90% 加自选 4 深信服 SZ300454 ",
+        "英伟达 NVDA 6496.00热度 -0.89% 加自选 2 1 Anthropic ANT 4843.00热度 -4.18% 加自选 3 1 紫金矿业 SH601899 4377.00热度 +8.90% 加自选 4 深信服 SZ300454 2690.00热度 +15.",
+        "opic ANT 4843.00热度 -4.18% 加自选 3 1 紫金矿业 SH601899 4377.00热度 +8.90% 加自选 4 深信服 SZ300454 2690.00热度 +15.66% 加自选 5 网宿科技 SZ300017 2535.00热度 +19.9",
+        "矿业 SH601899 4377.00热度 +8.90% 加自选 4 深信服 SZ300454 2690.00热度 +15.66% 加自选 5 网宿科技 SZ300017 2535.00热度 +19.99% 加自选 6 1 MINIMAX-W 00100 1967.00热度",
+        " SZ300454 2690.00热度 +15.66% 加自选 5 网宿科技 SZ300017 2535.00热度 +19.99% 加自选 6 1 MINIMAX-W 00100 1967.00热度 -3.66% 加自选 7 1 万科A SZ000002 1962.00热度",
+        "00017 2535.00热度 +19.99% 加自选 6 1 MINIMAX-W 00100 1967.00热度 -3.66% 加自选 7 1 万科A SZ000002 1962.00热度 -2.94% 加自选 8 中际旭创 SZ300308 1917.00热度 -0.9",
+        "X-W 00100 1967.00热度 -3.66% 加自选 7 1 万科A SZ000002 1962.00热度 -2.94% 加自选 8 中际旭创 SZ300308 1917.00热度 -0.94% 加自选 打开雪球APP",
+        "A SZ000002 1962.00热度 -2.94% 加自选 8 中际旭创 SZ300308 1917.00热度 -0.94% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
