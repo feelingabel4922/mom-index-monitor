@@ -1,19 +1,19 @@
 {
-  "retrieved_at": "2027-01-01T03:57:07.067823+00:00",
+  "retrieved_at": "2027-01-01T05:01:28.635250+00:00",
   "sources": {
     "ANT": {
       "url": "https://stocktwits.com/symbol/ANT",
       "status": "page_fetched",
       "title": "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Fri, 01 Jan 2027 03:57:07 GMT",
-        "Age": null,
+        "Date": "Fri, 01 Jan 2027 05:01:28 GMT",
+        "Age": "162",
         "Last-Modified": null
       },
       "evidence": [
-        "losed $144.70 $1.69 (1.17%) After Hours 5 6 , 9 2 0 10 Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
-        "Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,920 i",
-        "y Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,920 investors",
+        "losed $144.70 $1.69 (1.17%) After Hours 5 6 , 9 2 6 10 Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Po",
+        "Extremely Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,926 i",
+        "y Bearish Sentiment How do you feel about ANT? Bullish Bearish Loading... Expand chart Popular News Fundamentals Futures Info 56,926 investors",
         "ANT: Anthropic Latest Stock Price, Analysis, News and Trading Ideas Home Trending News Earning",
         "e see here. Log In Sign Up Sign Up Home Symbol ANT ANT Anthropic $143.01 $8.67 (5.65%) Regular Hours · Closed $144.70 $1.69 (1.17%) After Hours ",
         "oup · Delayed quote See contracts and specs Info About Anthropic PBC - Ordinary Shares - Class A Sector Technology Services Industry Packaged So",
@@ -28,13 +28,14 @@
       "status": "page_fetched",
       "title": "GLD ETF Stock Price, SPDR Gold Share Current Price, News, Analysis",
       "http_headers": {
-        "Date": "Fri, 01 Jan 2027 03:57:07 GMT",
-        "Age": "859",
+        "Date": "Fri, 01 Jan 2027 05:01:28 GMT",
+        "Age": "359",
         "Last-Modified": null
       },
       "evidence": [
-        " 9 5 3 45 Neutral Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,953 investors",
-        "5 Neutral Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,953 investors are wat",
+        "losed $326.88 $0.18 (0.06%) After Hours 9 7 , 9 5 4 44 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Po",
+        " 9 5 4 44 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,954 investors",
+        "4 Bearish Sentiment How do you feel about GLD? Bullish Bearish Loading... Expand chart Popular News Fundamentals Info 97,954 investors are wat",
         "mer on WS, need to remind him to switch the program to bullish before he leaves today. Or he may forget after tomorrows party. Just saying 😎 2"
       ],
       "sentiment": null,
@@ -45,15 +46,15 @@
       "status": "page_fetched",
       "title": "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment",
       "http_headers": {
-        "Date": "Fri, 01 Jan 2027 03:57:07 GMT",
-        "Age": "801",
+        "Date": "Fri, 01 Jan 2027 05:01:28 GMT",
+        "Age": "114",
         "Last-Modified": null
       },
       "evidence": [
-        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now WEN FPS D",
-        "sed $152.34 $0.58 (0.38%) After Hours 1 1 8 , 8 9 5 59 Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart P",
-        "8 9 5 59 Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,895",
+        "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earnings AI Agent Markets DIA SPY QQQ Trending now BROS CVX ",
+        "sed $152.34 $0.58 (0.38%) After Hours 1 1 8 , 8 9 9 58 Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart P",
+        "8 9 9 58 Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
+        " Bullish Sentiment How do you feel about SPCX? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 118,899",
         "SpaceX Stock Price Today | SPCX Ticker, News, Retail Sentiment Home Trending News Earn",
         "see here. Log In Sign Up Sign Up Home Symbol SPCX SPCX SpaceX $152.92 $1.34 (0.89%) Regular Hours · Closed $152.34 $0.58 (0.38%) After Hours ",
         "pace Exploration Technologies Corp., doing business as SpaceX, operates as an aerospace manufacturer, launch service provider, and satellite "
@@ -66,16 +67,18 @@
       "status": "page_fetched",
       "title": "NVDA: NVIDIA Corp Latest Stock Price, Analysis, News and Trading Ideas",
       "http_headers": {
-        "Date": "Fri, 01 Jan 2027 03:57:07 GMT",
-        "Age": "451",
+        "Date": "Fri, 01 Jan 2027 05:01:28 GMT",
+        "Age": "468",
         "Last-Modified": null
       },
       "evidence": [
-        "ed $134.85 $0.401 (0.30%) After Hours 7 0 6 , 9 3 1 24 Extremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
+        "ed $134.85 $0.401 (0.30%) After Hours 7 0 6 , 9 3 5 24 Extremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart P",
         "xtremely Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info",
-        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,931",
-        "$CRWD $ZS funny stock market 9 pnvoss 4h ago $NVDA I'm bullish nvda $SNDK and $NOW Still not discouraged by today. It's weak hands being shake",
-        "mTrading0000 3h ago $NVDA closed at $134.85. I’m still bullish if buyers take back $135 and hold it after Monday’s open \n \nWouldn’t count on a"
+        " Bearish Sentiment How do you feel about NVDA? Bullish Bearish Loading... Expand chart Popular News Earnings Fundamentals Futures Info 706,935",
+        "$CRWD $ZS funny stock market 9 pnvoss 5h ago $NVDA I'm bullish nvda $SNDK and $NOW Still not discouraged by today. It's weak hands being shake",
+        "mTrading0000 4h ago $NVDA closed at $134.85. I’m still bullish if buyers take back $135 and hold it after Monday’s open \n \nWouldn’t count on a",
+        "Wednesday, January 6, 3:40 PM:** Nvidia's Ian Buck and SpaceX's Starlink head discuss computing in orbit, which is relevant to both NVDA and ",
+        "computing in orbit, which is relevant to both NVDA and SpaceX.\n- **Wednesday, January 6, 5:00 PM:** Lenovo's keynote at the Sphere, with AMD'"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
@@ -85,22 +88,21 @@
       "status": "page_fetched",
       "title": "雪球热股",
       "http_headers": {
-        "Date": "Fri, 01 Jan 2027 03:57:08 GMT",
+        "Date": "Fri, 01 Jan 2027 05:01:30 GMT",
         "Age": null,
         "Last-Modified": null
       },
       "evidence": [
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 Anthropic ANT 1692.00热度 -5.65% 加自选 2 万科A SZ",
-        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 Anthropic ANT 1692.00热度 -5.65% 加自选 2 万科A SZ000002 1518.00热度 -2.94% 加自选 3 紫金矿业 SH601899 13",
-        " ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 Anthropic ANT 1692.00热度 -5.65% 加自选 2 万科A SZ000002 1518.00热度 -2.94% 加自选 3 紫金矿业 SH601899 1353.00热度 +8.90%",
-        "thropic ANT 1692.00热度 -5.65% 加自选 2 万科A SZ000002 1518.00热度 -2.94% 加自选 3 紫金矿业 SH601899 1353.00热度 +8.90% 加自选 4 1 华发股份 SH600325 1218.00热度 -10",
-        "A SZ000002 1518.00热度 -2.94% 加自选 3 紫金矿业 SH601899 1353.00热度 +8.90% 加自选 4 1 华发股份 SH600325 1218.00热度 -10.10% 加自选 5 1 深信服 SZ300454 1169.00热度 +",
-        "SH601899 1353.00热度 +8.90% 加自选 4 1 华发股份 SH600325 1218.00热度 -10.10% 加自选 5 1 深信服 SZ300454 1169.00热度 +15.66% 加自选 6 英伟达 NVDA 933.00热度 -1.33% 加",
-        "SH600325 1218.00热度 -10.10% 加自选 5 1 深信服 SZ300454 1169.00热度 +15.66% 加自选 6 英伟达 NVDA 933.00热度 -1.33% 加自选 7 中际旭创 SZ300308 913.00热度 -0.94% 加自选 ",
-        "度 -10.10% 加自选 5 1 深信服 SZ300454 1169.00热度 +15.66% 加自选 6 英伟达 NVDA 933.00热度 -1.33% 加自选 7 中际旭创 SZ300308 913.00热度 -0.94% 加自选 8 九阳股份 SZ002242 86",
-        " 1 深信服 SZ300454 1169.00热度 +15.66% 加自选 6 英伟达 NVDA 933.00热度 -1.33% 加自选 7 中际旭创 SZ300308 913.00热度 -0.94% 加自选 8 九阳股份 SZ002242 868.00热度 -7.00% ",
-        "选 6 英伟达 NVDA 933.00热度 -1.33% 加自选 7 中际旭创 SZ300308 913.00热度 -0.94% 加自选 8 九阳股份 SZ002242 868.00热度 -7.00% 加自选 打开雪球APP",
-        "际旭创 SZ300308 913.00热度 -0.94% 加自选 8 九阳股份 SZ002242 868.00热度 -7.00% 加自选 打开雪球APP"
+        "雪球热股 股票 ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 华发股份 SH600325 1941.00热度 -10.10% 加自选 2 Anthr",
+        " ETF 热搜榜 飙升榜 热评榜 自选榜 发现热门股票 1小时 1 华发股份 SH600325 1941.00热度 -10.10% 加自选 2 Anthropic ANT 1383.00热度 -5.65% 加自选 3 紫金矿业 SH601899 1325.00热度 +8.9",
+        "自选榜 发现热门股票 1小时 1 华发股份 SH600325 1941.00热度 -10.10% 加自选 2 Anthropic ANT 1383.00热度 -5.65% 加自选 3 紫金矿业 SH601899 1325.00热度 +8.90% 加自选 4 万科A SZ000002 11",
+        " SH600325 1941.00热度 -10.10% 加自选 2 Anthropic ANT 1383.00热度 -5.65% 加自选 3 紫金矿业 SH601899 1325.00热度 +8.90% 加自选 4 万科A SZ000002 1149.00热度 -2.94%",
+        "hropic ANT 1383.00热度 -5.65% 加自选 3 紫金矿业 SH601899 1325.00热度 +8.90% 加自选 4 万科A SZ000002 1149.00热度 -2.94% 加自选 5 九阳股份 SZ002242 1022.00热度 -7.00%",
+        "矿业 SH601899 1325.00热度 +8.90% 加自选 4 万科A SZ000002 1149.00热度 -2.94% 加自选 5 九阳股份 SZ002242 1022.00热度 -7.00% 加自选 6 深信服 SZ300454 930.00热度 +15.66%",
+        "A SZ000002 1149.00热度 -2.94% 加自选 5 九阳股份 SZ002242 1022.00热度 -7.00% 加自选 6 深信服 SZ300454 930.00热度 +15.66% 加自选 7 盐湖股份 SZ000792 915.00热度 +3.61% ",
+        "阳股份 SZ002242 1022.00热度 -7.00% 加自选 6 深信服 SZ300454 930.00热度 +15.66% 加自选 7 盐湖股份 SZ000792 915.00热度 +3.61% 加自选 8 中际旭创 SZ300308 795.00热度 -0.94%",
+        "信服 SZ300454 930.00热度 +15.66% 加自选 7 盐湖股份 SZ000792 915.00热度 +3.61% 加自选 8 中际旭创 SZ300308 795.00热度 -0.94% 加自选 打开雪球APP",
+        "湖股份 SZ000792 915.00热度 +3.61% 加自选 8 中际旭创 SZ300308 795.00热度 -0.94% 加自选 打开雪球APP"
       ],
       "sentiment": null,
       "note": "Unvalidated visible text excerpts; no inferred score; HTTP date is not metric timestamp"
